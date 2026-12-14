@@ -1,0 +1,3146 @@
+[
+  {
+    "path": "bots/class/arcana-invoker/00-prerequisites.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Prerequisites",
+    "desc": "The four gates the class sits behind: level 80, quest 8733 \"The World\", Swordhaven rank 10, Chaos rank 10.",
+    "autoload": null,
+    "sha256": "a04c328a054850cf0d346283a8f6da2a713953d8df173c2e0242fae2ca42839f"
+  },
+  {
+    "path": "bots/class/arcana-invoker/01-card-01.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 1",
+    "desc": "Magician's Desire (85452): Staff of Inversion, BattleMage Armor, Nightlocke War Staff, Calamitous Warlic's Tome, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "5ac4c37397ec1c3848baf682bfa64bdfb9fba7dc5d7b7f4f73f3c2b026bddba1"
+  },
+  {
+    "path": "bots/class/arcana-invoker/02-card-02.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 2",
+    "desc": "High Priestess' Intuition (85453): Dishpan Cleric Costume, Chaotic Healer, Battle Cleric of the Dragon, Amia's Cult Secret 2, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "8f7f21e91f095b2a35da65c5d46b18cab8507da73512b483d354ce30992be986"
+  },
+  {
+    "path": "bots/class/arcana-invoker/03-card-03.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 3",
+    "desc": "Empress' Initiative (85455): Queen's Sage Scythe, ShadowFlame Empress, Fragment of the Queen 10, Empress' Finger's Ring 3, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "a9e8573cac576081c2c91a91d807ac17ca3cbf2bcc32b90ed198c4cff97b88c5"
+  },
+  {
+    "path": "bots/class/arcana-invoker/04-card-04.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 4",
+    "desc": "Emperor's Authority (85457): King Klunk's Crown, Crowned Skull of Na'al, Zealous Crown, Lich Emperor's Catalyst 4, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "c68c25af2c36aaccbeab83297ef6be40688fdea027143827f07e62703275aa60"
+  },
+  {
+    "path": "bots/class/arcana-invoker/05-card-05.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 5",
+    "desc": "Hierophant's Servitude (85459): Divine Elixir 55, Blessed Abezeth, Inquisitor of the Light, Chaos Weaver Cleric's Doctrine 5, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "d752da12fd8a3b9a7e700391ab4c2a5f5c14c7cbf9b5aff63092e820db1b6ddb"
+  },
+  {
+    "path": "bots/class/arcana-invoker/06-card-06.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 6",
+    "desc": "Lovers' Embrace (85461): Love Token 666, Time Heart 166, Storm Heart 6, Mercutio's Heart 66, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "2b1efbd8084936c36344fc7d05a0131d4e8eb0dc2548ae7585eceef470e5bb37"
+  },
+  {
+    "path": "bots/class/arcana-invoker/07-card-07.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 7",
+    "desc": "Chariot's Triumph (85463): Racing Trophy 300, Sphinx Sentinel, Dread Deadmoor BattleAxe, SMU Brutalcorn's Horn 77, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "4ea489df4e42e659602822dda73dea20ec3af49c79952ea6acfd66ff7f07f915"
+  },
+  {
+    "path": "bots/class/arcana-invoker/08-card-08.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 8",
+    "desc": "Justice's Righteousness (85465): Ouroboros Scale 88, Libran Scales, Akriloth's Scale 888, ArchFiend DragonKnight's Scale 8, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "996a221ce1a0d9dd1fb995a6ff6ef878574653fe01626a459f3b68cacb055291"
+  },
+  {
+    "path": "bots/class/arcana-invoker/09-card-09.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 9",
+    "desc": "Hermit's Solitude (85467): Fa's Gamer Fuel 99, ARTX 3090 Controller, Soulseeker's Grim Hood, Nothing's Solus 999, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "8675fc71e03f655a0e2ce5fa477b32a9057e74a5e2097c2d42b510fbdd0b5bdf"
+  },
+  {
+    "path": "bots/class/arcana-invoker/10-card-10.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 10",
+    "desc": "Wheel of Fortune's Destiny (85469): Lucky Pet, Second Chance Coin 10, Treasure Chest 250, Ultra Lobthulu's Fortune 100, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "a3a0a79ee488b4f643894107e6e00c22298b2d367070dec4003a2b41cd5004d9"
+  },
+  {
+    "path": "bots/class/arcana-invoker/11-card-11.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 11",
+    "desc": "Strength's Fortitude (85471): Enchanted Martial Artist's Gi, Strong Axe of Golmoth, Fortitude Tonic 11, Strong Drag's Intact Wing 11, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "e9a0b11d01b753a61907aa2eac0ef02dbc611bc63fca5f0daf642428850c7e13"
+  },
+  {
+    "path": "bots/class/arcana-invoker/12-card-12.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 12",
+    "desc": "Hanged Man's Discernment (85473): Chained Rune Bonebreakers, Noble Sacrifice, The Answer, Astero's Insight 12, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "c81e8ede8ce928414f828264ef81b8e30cc28702be2a083d26ebbc9117ec76fe"
+  },
+  {
+    "path": "bots/class/arcana-invoker/13-card-13.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 13",
+    "desc": "Death's Mortality (85475): Death's Oversight 10, Death Pit Arena Medal 250, Enchanted DeathKnight, Super Death's Scythe Fragment 13, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "f30b9f146775d5087de383587670baf237f964f28fd006d733a8b33bcc5bb1e5"
+  },
+  {
+    "path": "bots/class/arcana-invoker/14-card-14.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 14",
+    "desc": "Temperance's Frugality (85477): Celestial Wings of Guiding, Blessed Coffee Cup, Northern Crown 10, Azkorath's Wing 14, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "1d6e0eb9aa4b028dee84b921b83bd0d197924e3b8e6f91a5f4c3ac40a9f52e88"
+  },
+  {
+    "path": "bots/class/arcana-invoker/15-card-15.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 15",
+    "desc": "Devilish Temptation (85479): Fiendish Outlaw, Fiendish Remains 50, Glass Horns, Fiend Champion's Spike 15, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "41aff9357b4383b087acbb00386a845d2f31fe94a13ecc00574880f99447ae0b"
+  },
+  {
+    "path": "bots/class/arcana-invoker/16-card-16.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 16",
+    "desc": "Tower's Upheaval (85481): Earth Stone 500, Dragon Runestone 20, Arcangrove Tower House, Nevanna's Revelation 16, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "935e51dfd1fff136e93d8bf501508b0ff4a3cfed6f7da719ec60323c969bba4c"
+  },
+  {
+    "path": "bots/class/arcana-invoker/17-card-17.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 17",
+    "desc": "Star's Hope (85483): Star Scrap 500, Rising Star Token 116, Dark Stars, Star Sapphire Fragment 17, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "850d5c2270629477adb273b64b1eeabd6cdb85f84ba69beb824cfa9fd0dc1d8e"
+  },
+  {
+    "path": "bots/class/arcana-invoker/18-card-18.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 18",
+    "desc": "Moon's Illusion (85485): Moon Rock Fragments 300, Blood Moon Warrior, Celestial Khopesh, The Moon's Reflection 18, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "39aa4d0e673b00bed051a80a720da0cbfd162820c54e1be6f4d5df514caf44ab"
+  },
+  {
+    "path": "bots/class/arcana-invoker/19-card-19.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 19",
+    "desc": "Sun's Optimism (85487): Golden Sun Seal 190, Sun Zone Chit 190, Armor of the Sun, The Sun's Enlightenment 19, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "f6645ccd142e3ad08a3298467ed13d0fbc1ff5085e31e7bd376ab2e807240abc"
+  },
+  {
+    "path": "bots/class/arcana-invoker/20-card-20.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 20",
+    "desc": "Judgement's Absolution (85489): Trumpet, Judgment Tonic 20, Enchanted Lance of Doom Reborn, Minos' Sentence 20, merged at 2434 in arcana.",
+    "autoload": null,
+    "sha256": "6b854565b0cf61b9a6938b96900fd19039805b688cb5500f21cd96a9d0cddad3"
+  },
+  {
+    "path": "bots/class/arcana-invoker/21-card-21.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - Card 21",
+    "desc": "The World's Voyage (85491): ten Darkon materials x22, merged at 2434 in arcana. Needs the Elegy of Madness saga finished.",
+    "autoload": null,
+    "sha256": "dc8f620e52f716cc076eb03abc9ea8595245ebdc1bfb01a088ce8e5f8f99929b"
+  },
+  {
+    "path": "bots/class/arcana-invoker/22-the-class.ts",
+    "kind": "bots",
+    "name": "Arcana Invoker - The Class",
+    "desc": "The five Arcana Particle quests 9693-9697 and the class at shop 2436 in arcana. Needs every card merged first.",
+    "autoload": null,
+    "sha256": "cf662e5c5a80a64625f4dbd7662c5bcba39b190b9affa197776f42edf8d17661"
+  },
+  {
+    "path": "bots/class/arch-doomknight.ts",
+    "kind": "bots",
+    "name": "Arch DoomKnight",
+    "desc": "Quest 6798 once more for the Arch DoomKnight class itself: fills the seven requirements and turns in on the first reward row. Run bots/items/arch-doomknight-helm.ts first; each 6798 reward costs its own run of the list.",
+    "autoload": null,
+    "sha256": "94784b460db6633c9907c2e2c4c1cf5ab45a5438f331541b36612c8af2a0718d"
+  },
+  {
+    "path": "bots/class/archfiend.ts",
+    "kind": "bots",
+    "name": "ArchFiend",
+    "desc": "Unlock the ArchFiend class: Void Promotion (8476) for the Abyssal Contract, then buy the class in tercessuinotlim.",
+    "autoload": null,
+    "sha256": "759609ddacc3a255642a48ac13a009c4a474ec8b1b7d86e0f43baf6774aa63ac"
+  },
+  {
+    "path": "bots/class/archmage.ts",
+    "kind": "bots",
+    "name": "ArchMage",
+    "desc": "Unlock the ArchMage class: the 8909-8911 setup chains, five Unbound Tomes, the five Books, 250 Elemental Bindings and the Ascension turn-in. Needs level 80, five rank-10 factions and about 20M gold across runestones, quills and insignia merges; boss-rate singletons make this a long run.",
+    "autoload": null,
+    "sha256": "e416f63d1b8559c850e594428df5197c17a1e2162b703b912738fd4acd06457e"
+  },
+  {
+    "path": "bots/class/archpaladin.ts",
+    "kind": "bots",
+    "name": "ArchPaladin",
+    "desc": "Unlock the ArchPaladin class: the eight class quests with the two unlocks they hide, and the class itself.",
+    "autoload": null,
+    "sha256": "6b896146f19b610ffa723f2889ea1ff9dc9654ff959937be6e9c9c15ba9b5bf2"
+  },
+  {
+    "path": "bots/class/cryomancer.ts",
+    "kind": "bots",
+    "name": "Cryomancer",
+    "desc": "Buy the Cryomancer class (27525) with 84 Glacera Ice Tokens: the two daily turn-ins pay 12 and 18 off one Dark Ice each, so it is a seven-reset run.",
+    "autoload": null,
+    "sha256": "02bd625318a3b9f9c2e32337501e65e0b338f89809b01266004d75911a16bfc3"
+  },
+  {
+    "path": "bots/class/dragon-of-time/00-prerequisites.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - prerequisites",
+    "desc": "The two gates the class sits behind: level 75 and Loremaster rank 4 for the librarium shop.",
+    "autoload": null,
+    "sha256": "61bd4c13bf33d9a0828ffd5dd4aee2c2cbd3b5589580f432d2450d641e70062c"
+  },
+  {
+    "path": "bots/class/dragon-of-time/01-acquiring-ancient-secrets.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Acquiring Ancient Secrets",
+    "desc": "Quest 7716: mummy glyphs, the librarium lore, historia pages, the Frost King's story and the bacon cat's memories.",
+    "autoload": null,
+    "sha256": "adb7756ec789feeb8af83963a0ee706cf9cf4d5a5e070248a8dc8a2dc5657717"
+  },
+  {
+    "path": "bots/class/dragon-of-time/02-time-to-train-yourself.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Time to Train Yourself",
+    "desc": "Quest 7717: Desoloth, Nythera, Goregold, Victorious and three Trigoras phase-two kills.",
+    "autoload": null,
+    "sha256": "9f5eedc73c4f52d6eb7f1954557925bc78fe766fee3af54fcf2c956e7ca4b81a"
+  },
+  {
+    "path": "bots/class/dragon-of-time/03-golden-blade-of-fate.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Golden Blade of Fate",
+    "desc": "The eleven-quest forge chain that pays the Golden Blade of Fate, 7718's first blade turn-in.",
+    "autoload": null,
+    "sha256": "8098bab5d5f04d6264758368cccd253a074f9e34bb3ab7be9a081d8205b01d84"
+  },
+  {
+    "path": "bots/class/dragon-of-time/04-pink-blade-of-destruction.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Pink Blade of Destruction",
+    "desc": "Forging a Friendship (7650): the dyes, the badges, the lab bosses and 500 Spirit Orbs, 7718's second blade turn-in.",
+    "autoload": null,
+    "sha256": "957ef9fa62f689b3754d5e9dd3e832a0cd87cdb003f7bebfd8f2f76f0fea1e6e"
+  },
+  {
+    "path": "bots/class/dragon-of-time/05-do-you-have-the-time.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Do You Have the Time?",
+    "desc": "Quest 7718: the stabilizer from Laken, the codex behind the Dragonoid's hour key, and one hundred timestream strings.",
+    "autoload": null,
+    "sha256": "9328ccbe35bba0570d0bc942678f711b886131c4933cea282a35550d59419c8c"
+  },
+  {
+    "path": "bots/class/dragon-of-time/06-through-the-wormhole.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Through the Wormhole",
+    "desc": "Quest 7719: the Incarnation of Time, the portal war, the ChronoLord and Cornholio, for the Dragon of Time Armor.",
+    "autoload": null,
+    "sha256": "e94264e5248f2e55f0fc1982b7a736c22cd0b4b60319478471bc32d971d895ae"
+  },
+  {
+    "path": "bots/class/dragon-of-time/07-rend.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Rend",
+    "desc": "Quest 7720: the Dragon Summoner's portals, ten studied slashes and one hundred and twenty-five hydra fangs.",
+    "autoload": null,
+    "sha256": "5517b291752970d7c261b193dbccedc0e3895e4540ae0b8d09815e33c8e3d015"
+  },
+  {
+    "path": "bots/class/dragon-of-time/08-confluence-of-fates.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Confluence of Fates",
+    "desc": "Quest 7721: the void sword, a hundred Darkon receipts, Terrane's feather, the cross-dimensional armory, the star serpent and the collector's shop.",
+    "autoload": null,
+    "sha256": "dbe7e253eb575c71a26e21f5fd0a65958b7642660633e91617775a34428663a3"
+  },
+  {
+    "path": "bots/class/dragon-of-time/09-dragons-will.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Dragon's Will",
+    "desc": "Quest 7722: slime, void dragon cells, ArchFiend plasma, kraken vertebrae, Dread Fang and the Ultra Chaos Dragon.",
+    "autoload": null,
+    "sha256": "b3c7b1f7ef8844f6f1c3a3b74a8aeafd00c815b9738c1a79b07db96aad3b2d25"
+  },
+  {
+    "path": "bots/class/dragon-of-time/10-burning-fates.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Burning Fates",
+    "desc": "Quest 7723: three thousand fire essences, Akriloth's tongue, Ultra Phedra's embers and the Void Reaper's ashes.",
+    "autoload": null,
+    "sha256": "f2f4e601f605541b83abd41306b7b069e43f2efc0dc73a66493b4e1fda6b9bd0"
+  },
+  {
+    "path": "bots/class/dragon-of-time/11-heros-heartbeat.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - Hero's Heartbeat",
+    "desc": "Quest 7724: the Mysterious Egg, a Conquered Past, one hundred Slugbutter trophies and Icewing's laurel \u2014 the class reward.",
+    "autoload": null,
+    "sha256": "8c7163f3417d2dc91ed0855779ee46c1c1ac15f7bc8b5b6a5a97fcbb2a2f040b"
+  },
+  {
+    "path": "bots/class/dragon-of-time/12-im-loving-it-my-way.ts",
+    "kind": "bots",
+    "name": "Dragon of Time - I'm Loving It My Way",
+    "desc": "Quest 7725: the three horn and wing rows, one Borgar bought in Borgars per turn-in.",
+    "autoload": null,
+    "sha256": "fb16e91b2b67e3f90198174c3e957a4abb16381b8bf6e496c54d84d7ecd56be8"
+  },
+  {
+    "path": "bots/class/dragonslayer-general.ts",
+    "kind": "bots",
+    "name": "Dragonslayer General",
+    "desc": "Unlock the Dragonslayer General class: the Dracolich materials, then the Dragontown shop.",
+    "autoload": null,
+    "sha256": "e91dfd67409d677914bc81d520b83ad234efbee2ad6f969f2afc3835dca5664b"
+  },
+  {
+    "path": "bots/class/dragonslayer.ts",
+    "kind": "bots",
+    "name": "Dragonslayer",
+    "desc": "Unlock the Dragonslayer class: the Lair chain, then Galanoth's shop.",
+    "autoload": null,
+    "sha256": "0ad446f9fd0c7cfb4e732fc74ab97bf3c99827ff8858e8e96ca2b1b06d343d91"
+  },
+  {
+    "path": "bots/class/eternal-inversionist.ts",
+    "kind": "bots",
+    "name": "Eternal Inversionist",
+    "desc": "The 4D Pyramid Rep class: Sekt's chain for the shop, Eternal rank 10 for the row, then the buy at fourdpyramid shop 1275.",
+    "autoload": null,
+    "sha256": "6d7206137d817a487f08409e71a104656719cb45c1f8a6a309327a56892b2bce"
+  },
+  {
+    "path": "bots/class/frost-spiritreaver.ts",
+    "kind": "bots",
+    "name": "Frost SpiritReaver",
+    "desc": "The Glaceran class end to end: the Frost Sigil, the Fallen Scythe, the Kyanos tokens, then Ice-Ninth x9 and Glaceran Attunement x15 into Ice See You.",
+    "autoload": null,
+    "sha256": "af39b3da7f48f9beb15d99769700c42de11e216f55be3fa215fbac526c6d0fb7"
+  },
+  {
+    "path": "bots/class/frostval-barbarian.ts",
+    "kind": "bots",
+    "name": "Frostval Barbarian",
+    "desc": "The Frostvale class: six pieces into one quest, and the Crypto Token daily that gates the Infernal Ice Heart.",
+    "autoload": null,
+    "sha256": "795c46fd4f06f83fadda10cef6e1a31d84acf93800d0d227629907f2fd666a6d"
+  },
+  {
+    "path": "bots/class/kathool-adept/01-ka-prerequisites.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - prerequisites",
+    "desc": "Gates for the class quests: level 80, the Sea Voice chapter, Somnia rank 10 and Fishing rank 10.",
+    "autoload": null,
+    "sha256": "b2a07fedf71cf0538fc6d86299ba2e99e529027a7b185b486b4ced2fa9082f3b"
+  },
+  {
+    "path": "bots/class/kathool-adept/02-kathool-acolyte.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Kathool Acolyte",
+    "desc": "The one accept armor that is a drop instead of a merge: Kathool himself in deepchaos.",
+    "autoload": null,
+    "sha256": "0b2b2f1f0834ced2f4760bd04853ec03188bd1d3ef6eb427baebe3a5185f5d39"
+  },
+  {
+    "path": "bots/class/kathool-adept/03-ashray-villager.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Ashray Villager",
+    "desc": "Merge 72843 at 2273 in ashray: 30 Treasure Chests and 50 Sur-gion Tokens.",
+    "autoload": null,
+    "sha256": "2bb48f0ece62b7be5283a50a4b96a7a0d3da6e99290cb4247e8a00f5cd1aa1ae"
+  },
+  {
+    "path": "bots/class/kathool-adept/04-undine-defence-director.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Undine Defence Director",
+    "desc": "Merge 77964 at 2288 in sunlightzone: 200 Sun Zone Chits and 10 Undine Base Scrips.",
+    "autoload": null,
+    "sha256": "1751459deb961855d8a5cf5e7fbaa0e49b4b2fb861dd505baccb0c86d1762ed4"
+  },
+  {
+    "path": "bots/class/kathool-adept/05-evacuation-protocol-suit.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Evacuation Protocol Suit",
+    "desc": "Merge 77092 at 2293 in twilightzone: 100 Sundered Tentacles and 12 Undine Visitor Badges.",
+    "autoload": null,
+    "sha256": "e2104c0f9b4214d927ed0c02a4ece074b6ea4a1318a79eac4a820c3cd8bb2ace"
+  },
+  {
+    "path": "bots/class/kathool-adept/06-elven-heritage-guardian.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Elven Heritage Guardian",
+    "desc": "Merge 77487 at 2302 in midnightzone: 40 Water Elf Pearls and 14 Undine Base Scrips.",
+    "autoload": null,
+    "sha256": "9d6daa02eb63bac254bc6fcd49835726a6a3c394dad7910c6dfbf83b7a2203b7"
+  },
+  {
+    "path": "bots/class/kathool-adept/07-ashray-elf-warden.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Ashray Elf Warden",
+    "desc": "Merge 67431 at 2304 in abyssalzone: 200 Water Elf Antlers and 10 Undine Base Scrips. DeepWater Drow's recipe eats one, so run this again after it.",
+    "autoload": null,
+    "sha256": "97ae1101cccc733a2b288bc8ec25061da36344963ffe9a33df4f8c9e9c99904c"
+  },
+  {
+    "path": "bots/class/kathool-adept/08-deepwater-drow.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - DeepWater Drow",
+    "desc": "Merge 79050 at 2316 in trenchobserve: 30 Dark Elf Pearls, 10 Undine Base Scrips and one Ashray Elf Warden.",
+    "autoload": null,
+    "sha256": "e7025cde936e2bc82050676c88bbb4f91b8c7ad882d444f4ca757a530565b2fe"
+  },
+  {
+    "path": "bots/class/kathool-adept/09-midnight-glaucus-sage.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Midnight Glaucus Sage",
+    "desc": "Merge 79161 at 2320 in seavoice, which needs the three Glaucus merges under it and 90 Bioluminessence.",
+    "autoload": null,
+    "sha256": "8e80a88d3d53985597c445cd6ff0b9bcc64b02e019cd9b201e30deeb96769b87"
+  },
+  {
+    "path": "bots/class/kathool-adept/10-bottom-feeder.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Bottom Feeder",
+    "desc": "Quest 10918 unlocks the class quest: 75 Kultist's Morsels and one Johnnyfish, or 10919 when Adeptus Kathooli is owned.",
+    "autoload": null,
+    "sha256": "9283a19573c61783622200a45eb132c86dcdcb315e6c4e70ac77258feb959637"
+  },
+  {
+    "path": "bots/class/kathool-adept/11-call-of-kathool.ts",
+    "kind": "bots",
+    "name": "Kathool Adept - Call of Kathool",
+    "desc": "Quest 10920: one Mad Morsel for the class itself.",
+    "autoload": null,
+    "sha256": "e1d5ae6f5f28ee4c5bfde454f6f364d62cea18fa713a70310a2478746f059a53"
+  },
+  {
+    "path": "bots/class/kings-echo.ts",
+    "kind": "bots",
+    "name": "King's Echo",
+    "desc": "Unlock the King's Echo class.",
+    "autoload": null,
+    "sha256": "abe3b06f3318d48d1486ee8e01731821d3df1f93899ef008600dd9848cc768bf"
+  },
+  {
+    "path": "bots/class/legion-revenant/01-fealty-1.ts",
+    "kind": "bots",
+    "name": "Legion Revenant - Fealty 1",
+    "desc": "Twenty Revenant's Spellscrolls: quest 6897's four Legion kills, twenty times over.",
+    "autoload": null,
+    "sha256": "90cc47397a264ee6e374e99cdb481f7fad00a68efa6d568c4cf050fd7ef565dc"
+  },
+  {
+    "path": "bots/class/legion-revenant/02-fealty-2.ts",
+    "kind": "bots",
+    "name": "Legion Revenant - Fealty 2",
+    "desc": "Six Conquest Wreaths: quest 6898's ten cohort kills, four hundred of each, six times over.",
+    "autoload": null,
+    "sha256": "0b8a0cdd02ffb5a51a6c69ea5e5b1fc403f1cea8be418303a1e39247fe19ae85"
+  },
+  {
+    "path": "bots/class/legion-revenant/03-fealty-3.ts",
+    "kind": "bots",
+    "name": "Legion Revenant - Fealty 3",
+    "desc": "Ten Exalted Crowns: four thousand Legion Tokens and the Dage currencies each, ten times over.",
+    "autoload": null,
+    "sha256": "f6490f2dce189db5da4289cc8ad253c9cf634694d1758043e104b08cd7ff32f1"
+  },
+  {
+    "path": "bots/class/legion-revenant/04-legion-revenant.ts",
+    "kind": "bots",
+    "name": "Legion Revenant - Fealty 4",
+    "desc": "Hand in quest 6900 for the class itself: twenty spellscrolls, six wreaths and ten crowns, on reward two.",
+    "autoload": null,
+    "sha256": "7bf9f3f26610ea84f718c50fbb82ca53f7574da150e28a4a32334f627378758c"
+  },
+  {
+    "path": "bots/class/lord-of-order/01-heart-of-servitude.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Heart of Servitude",
+    "desc": "Daily 1 of 10: quest 7156, five errands and the Citadel Ruins story under one of them.",
+    "autoload": null,
+    "sha256": "3f168415972d4956f3971aec63c81d5f1f3d20e967b2662063a2713d2763a3bb"
+  },
+  {
+    "path": "bots/class/lord-of-order/02-spirit-of-justice.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Spirit of Justice",
+    "desc": "Daily 2 of 10: quest 7157, four judgements in four boss rooms.",
+    "autoload": null,
+    "sha256": "72c7f0b2610993718f9cb7b8766e5b9ca686679b6c2fbd411b7d6a6f5f7e87a2"
+  },
+  {
+    "path": "bots/class/lord-of-order/03-purification-of-chaos.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Purification of Chaos",
+    "desc": "Daily 3 of 10: quest 7158, Chaoroot from the Nation shop and three chaos drops.",
+    "autoload": null,
+    "sha256": "46a19708bfbf0dfbfce58113696184c34c95b5673a1791463205d3735af41c06"
+  },
+  {
+    "path": "bots/class/lord-of-order/04-steadfast-will.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Steadfast Will",
+    "desc": "Daily 4 of 10: quest 7159, four boss pieces from four maps.",
+    "autoload": null,
+    "sha256": "1c9c47e09eba4654aa19894324f75880081b2ed14b9abcd6578e8dd89bf371ce"
+  },
+  {
+    "path": "bots/class/lord-of-order/05-strike-of-order.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Strike of Order",
+    "desc": "Daily 5 of 10: quest 7160, five relics, one of them from DragonFable Origins.",
+    "autoload": null,
+    "sha256": "22ef0c98e60b8d86ff6b40ccadef9e1d11099a0513bd840f07db203fb271cdcf"
+  },
+  {
+    "path": "bots/class/lord-of-order/06-harmony.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Harmony",
+    "desc": "Daily 6 of 10: quest 7161, three pieces and a hundred knights.",
+    "autoload": null,
+    "sha256": "07e8d3e5efeef683ca97f53578d87754ebc0f724defb82792600a3880743c78b"
+  },
+  {
+    "path": "bots/class/lord-of-order/07-ordinance.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Ordinance",
+    "desc": "Daily 7 of 10: quest 7162, four war fronts at fifty each.",
+    "autoload": null,
+    "sha256": "c16ec5113627b6169f369276b07b02457de52dbd8e3e381980503494efae42be"
+  },
+  {
+    "path": "bots/class/lord-of-order/08-axiom.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Axiom",
+    "desc": "Daily 8 of 10: quest 7163, five laws and a hundred red dragons.",
+    "autoload": null,
+    "sha256": "2bf6cc39a70840bfeafd4d6d5ea1542a8ad2d0a60e40c406c5bc077a89d18d27"
+  },
+  {
+    "path": "bots/class/lord-of-order/09-blessing-of-order.ts",
+    "kind": "bots",
+    "name": "Lord of Order - Blessing of Order",
+    "desc": "Daily 9 of 10: quest 7164, weapon imprints, the Lure of Order and two boss drops.",
+    "autoload": null,
+    "sha256": "a5f2a3574fb65fa1d11a6eb780448c8a2cd41ff49b29e61aae823e9133b03b80"
+  },
+  {
+    "path": "bots/class/lord-of-order/10-the-final-challenge.ts",
+    "kind": "bots",
+    "name": "Lord of Order - The Final Challenge",
+    "desc": "Daily 10 of 10: quest 7165, Champion of Chaos in the raid room, and the class itself.",
+    "autoload": null,
+    "sha256": "bdfdbf4a136b8b267b9d03ac03b74363dbb2acb714c79c1c09e1c3ddffde11b4"
+  },
+  {
+    "path": "bots/class/northlands-monk.ts",
+    "kind": "bots",
+    "name": "Northlands Monk",
+    "desc": "The Frostvale class: one drop off the Frozensoul Queen in the seasonal frozensoul map, no quest and no rep.",
+    "autoload": null,
+    "sha256": "2b3cd1929e2b9785f8c4587bf55d38eec1a02280e30d24a46b2f7e2b487410a8"
+  },
+  {
+    "path": "bots/class/scarlet-sorceress.ts",
+    "kind": "bots",
+    "name": "Scarlet Sorceress",
+    "desc": "The Blood Sorceress drop in the Tower of Mirrors, ranked to 10, then quest 6236 to turn it into the Scarlet Sorceress.",
+    "autoload": null,
+    "sha256": "d141fae3264e11a7a325194416e5c56fd6d9776cb6b2c5a3e60a1d4be2cac160"
+  },
+  {
+    "path": "bots/class/verus-doomknight/01-body-soul-and-domination.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - Body, Soul and Domination",
+    "desc": "Quest 9411: thirteen plating pieces from four maps, the first of the eight class quests.",
+    "autoload": null,
+    "sha256": "afcf58a410aa72858eedacfd93c5c457f491c38950fc28938f2681c87c92bd0d"
+  },
+  {
+    "path": "bots/class/verus-doomknight/02-of-the-same-cloak.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - Of the Same Cloak",
+    "desc": "Quest 9412: five one-off drops, the Empress' ShadowCloak being the rare one.",
+    "autoload": null,
+    "sha256": "eba1f67486b9351480f508c337d2f135936aff873f90f82228805526d4ba19a5"
+  },
+  {
+    "path": "bots/class/verus-doomknight/03-refracted-light.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - Refracted Light",
+    "desc": "Quest 9413: two 150-drop farm maps and the Dark Legion Paladin, then the Gold Hammer Chip off a tower boss that has to be re-entered for, then Chaos Artix.",
+    "autoload": null,
+    "sha256": "8e24835e4844b01e10c3b5eeb1dcd8a0e28a4f437a4db1c2ef6ea1ee9143ecaa"
+  },
+  {
+    "path": "bots/class/verus-doomknight/04-life-carve.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - Life Carve",
+    "desc": "Quest 9417: eight traces, one per element, and the bacon one. Needs Evil rank 10. Each is a boss spawn, so every leg is re-entered for rather than waited on.",
+    "autoload": null,
+    "sha256": "103e1c696ffa3108d1efbff2be6a33b006a1ac9ec801d7a5a47dd1eec3e4207b"
+  },
+  {
+    "path": "bots/class/verus-doomknight/05-soul-fracture.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - Soul Fracture",
+    "desc": "Quest 9416: forty souls from each of the six chaos bosses, five of them ultras.",
+    "autoload": null,
+    "sha256": "a8db31edd948fedd318487fefd8b6d9415061326126b53d0befb01423130960a"
+  },
+  {
+    "path": "bots/class/verus-doomknight/06-doom-spikes.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - Doom Spikes",
+    "desc": "Quest 9418: molars, dentures and the Sea Voice fight; the two Void merge pieces are merged from Void Energy and vouchers.",
+    "autoload": null,
+    "sha256": "b7e4fa50f16480e3465dfa9e448c28ff0c5881bb8544e679b9d0642e92bb7333"
+  },
+  {
+    "path": "bots/class/verus-doomknight/07-necrotic-blade.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - Necrotic Blade",
+    "desc": "Quest 9414: hands in the five weapons and helms farmed by bots/items; it stops naming the one that is missing.",
+    "autoload": null,
+    "sha256": "2fdf64113b90261044e65915368d4ed2f40781ae90857b387e48922c49262022"
+  },
+  {
+    "path": "bots/class/verus-doomknight/08-unleash-doom.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - Unleash Doom",
+    "desc": "Quest 9419: the million-drop rooms, then a hundred thousand skulls from Chaos Vordred.",
+    "autoload": null,
+    "sha256": "bd7b355461dff86ff2a08e3522056720435e071535d71d926c572f2d99bd170c"
+  },
+  {
+    "path": "bots/class/verus-doomknight/09-the-class.ts",
+    "kind": "bots",
+    "name": "Verus DoomKnight - The Class",
+    "desc": "Buy the class from the Termina Temple merge shop once the eight quests are done.",
+    "autoload": null,
+    "sha256": "b893ab09279495be747e0398532471db444ceaf6cd644430a0e866eed3664573"
+  },
+  {
+    "path": "bots/class/void-highlord.ts",
+    "kind": "bots",
+    "name": "Void Highlord",
+    "desc": "Unlock the Void Highlord class: fifteen Void HighLord's Challenge (5660) turn-ins for Roentgenium of Nulgath, the Void Crystal A/B merges at shop 1355 in tercessuinotlim, and the class itself. Elders' Blood is one per reset so this is a seventeen-reset run; the reagent fronts are preconditions and each stop names the bot that fills them.",
+    "autoload": null,
+    "sha256": "09a41964a599c005e973d8e266ff89e295b7cab556063836bfdfdf072cc4ebbf"
+  },
+  {
+    "path": "bots/farm/01-seven-circles-war-gold-exp.ts",
+    "kind": "bots",
+    "name": "Seven Circles War - Gold & EXP",
+    "desc": "Run the whole Seven Circles War chain to The Beast, then loop the Wrath Guard quests \u2014 Guards of Wrath, War Medals and Mega War Medals \u2014 until level 100 and 100M gold.",
+    "autoload": null,
+    "sha256": "4443eb852178ca26496a770a28e05532d0d0bbafb4fa8984f73eb785eb8c496c"
+  },
+  {
+    "path": "bots/farm/02-battle-ground-e-gold.ts",
+    "kind": "bots",
+    "name": "Battle Ground E - Gold",
+    "desc": "Sweep the Battle Ground E opponents while the two war quests turn in, until the gold floor is met.",
+    "autoload": null,
+    "sha256": "cd90bf740c8270f52509c2391662424484354ff6e4021f67ddef45475ad1cfaf"
+  },
+  {
+    "path": "bots/farm/03-alchemy-ingredients.ts",
+    "kind": "bots",
+    "name": "Alchemy ingredients",
+    "desc": "Farm every monster-dropped alchemy reagent to 30, the stack a potion craft asks for.",
+    "autoload": null,
+    "sha256": "e8d4aae2fe12fa3a5c30ea5ab4338fdc15a4d2d0d435146011f77f8b932b98ea"
+  },
+  {
+    "path": "bots/farm/combat-thropy.ts",
+    "kind": "bots",
+    "name": "Combat Trophy farm",
+    "desc": "Bludrut Brawl \u2014 walk to the captain room, clear it, claim the trophy, leave and re-enter.",
+    "autoload": null,
+    "sha256": "78594e966a400e5aa7b18dde283d92ba31a92fb6192dba1609c345647ca8cb03"
+  },
+  {
+    "path": "bots/farm/legion-token-first-class.ts",
+    "kind": "bots",
+    "name": "Legion Token (First Class Entertainment)",
+    "desc": "Legion Tokens off the legionarena boss: Axeros' Brooch is a 4% drop off Legion Fiend Rider and pays 120 tokens a turn-in, so about twenty-five kills per 120.",
+    "autoload": null,
+    "sha256": "94cefa7ca19c788524efbc05a3d09768e4b283f56377fe14bc5011c90b4d7f07"
+  },
+  {
+    "path": "bots/farm/legion-token.ts",
+    "kind": "bots",
+    "name": "Legion Token",
+    "desc": "Farm Legion Tokens with whichever Paragon pet the character owns, else Dreadrock, up to 40 000.",
+    "autoload": null,
+    "sha256": "bf83ed881b66398089fc36cc9263526754aca8af7f9f2f910c8b06f1d43b69c8"
+  },
+  {
+    "path": "bots/farm/legion/01-indulgence.ts",
+    "kind": "bots",
+    "name": "Indulgence",
+    "desc": "Turn Circles of Fate (7978) in for Indulgence: 25 Souls of Limbo and one essence each of Luxuria, Gluttony and Avarice a turn-in, from the Seven Circles.",
+    "autoload": null,
+    "sha256": "56db533515d060d91ec6d1810cb2cec1c51b1a71c829924bbcba78b972c221df"
+  },
+  {
+    "path": "bots/farm/legion/02-penance.ts",
+    "kind": "bots",
+    "name": "Penance",
+    "desc": "Merge Penance at shop 1984 in the Seven Circles War: one essence each of Wrath, Violence and Treachery plus 15 Souls of Heresy a Penance.",
+    "autoload": null,
+    "sha256": "6ed0fea42a5c966105a2652e6cf7a8fbade7ee3f07776cd91712d0830aba37c5"
+  },
+  {
+    "path": "bots/farm/legion/yami.ts",
+    "kind": "bots",
+    "name": "Yami",
+    "desc": "Turn Embracing Darkness (7409) in for Yami: 444 Dark Wisps off the r2 monsters in darkally a Yami, three Yami for Praxis.",
+    "autoload": null,
+    "sha256": "42d721be18516433daffc68ac35bec2e2310607f49bda520b2d4acb5786b59cf"
+  },
+  {
+    "path": "bots/farm/leveling.ts",
+    "kind": "bots",
+    "name": "Leveling",
+    "desc": "The low-level ladder to 100: Bone Berserker in Oaklore to 10, the Undead Giant in Swordhaven Undead to 20, then the Ice Storm Arena cells band by band.",
+    "autoload": null,
+    "sha256": "1439891d99aaaae4e7876b908fead6970c4024ea0495b81a411487e6cb460f6a"
+  },
+  {
+    "path": "bots/farm/nation/assisting-crag-and-bamboozle.ts",
+    "kind": "bots",
+    "name": "Assisting Crag and Bamboozle",
+    "desc": "Turn the member quest 5817 in for the Nulgath reagent row of your choice: one Sparrow's Blood a day from daily 803, and the reagent front the stop names.",
+    "autoload": null,
+    "sha256": "42539264a5d79399aa9257748bcc51947c6fae7480dd525c8431d908859bef57"
+  },
+  {
+    "path": "bots/farm/nation/bloody-chaos.ts",
+    "kind": "bots",
+    "name": "Bloody Chaos",
+    "desc": "Farm Bloody Chaos (7816) for Blood Gem of the Archfiend: Escherion's Helm, Vath's sword and two hundred Hydra scales a turn-in.",
+    "autoload": null,
+    "sha256": "a3d64172eae8af862481330d731d4b48381ce0503f9607e5cbc7fdb536ff61f7"
+  },
+  {
+    "path": "bots/farm/nation/crag-and-bamboozle.ts",
+    "kind": "bots",
+    "name": "Crag & Bamboozle",
+    "desc": "Run the Crag & Bamboozle pet's own quests: Relic of Chaos off Tainted Cores, Diamonds off Crag's free turn-in, Uni 13 off fifteen Diamonds and a Dark Makai Sigil, and Crag's Thirst off Unidentified 10.",
+    "autoload": null,
+    "sha256": "4004f4401d10724209340bc8199d1bfa27d0260a8ffba14617fedf4e437195f3"
+  },
+  {
+    "path": "bots/farm/nation/new-worlds-new-opportunities.ts",
+    "kind": "bots",
+    "name": "New Worlds, New Opportunities",
+    "desc": "Farm Slugfit/Cyclops/Makai/Imp/Wereboar turn-ins for New Worlds, New Opportunities (Bounty Hunter's Drone Pet or Nulgath's Birthday Gift).",
+    "autoload": null,
+    "sha256": "4d701982b31b36cf185d2b0474749f6f2d9010ec42f6eb7f5cacb2b9d912c01e"
+  },
+  {
+    "path": "bots/farm/nation/nulgath-demands-work.ts",
+    "kind": "bots",
+    "name": "Nulgath Demands Work",
+    "desc": "Turn Nulgath Demands Work (5259) in for Archfiend Essence Fragments: farms the wheel and Proof of Recruitment materials here, and stops naming the Uni 34, Blood Gem and Golden Hanzo Void legs it cannot.",
+    "autoload": null,
+    "sha256": "00c2bf6834434b7773dcfb956515dfc6b9a153869f2e1a00ff7f2d880a385c53"
+  },
+  {
+    "path": "bots/farm/nation/power-of-darkness.ts",
+    "kind": "bots",
+    "name": "The Power of Darkness",
+    "desc": "The Ebony Chest chain behind The Power of Darkness: the ??? row off The Dark Box, the three dreadfire keys into an Arcane Lodestone, the Mercury Elixir, then the two shop rows Acheron buys.",
+    "autoload": null,
+    "sha256": "a639ead37064945eebc6daf889005417fc42780ed6d07895a9f8524b4e36ae7b"
+  },
+  {
+    "path": "bots/farm/nation/reagents-no-pets.ts",
+    "kind": "bots",
+    "name": "Nation reagents (no pets)",
+    "desc": "Farm Nulgath reagents from Proof of Recruitment, the one source that needs no pet, house item or gold.",
+    "autoload": null,
+    "sha256": "a52653da2710194c1bbf6fb07efc391b873a1d7af7001bb13691d61dd015ae90"
+  },
+  {
+    "path": "bots/farm/nation/roents.ts",
+    "kind": "bots",
+    "name": "Roentgenium of Nulgath",
+    "desc": "Turn Void HighLord's Challenge (5660) in for Roentgenium of Nulgath: farms Essence of Nulgath, the daily Elders' Blood, the Black Knight Orb and the two shop items here, and stops naming the reagents that bots/farm/nation/reagents-no-pets.ts already fills.",
+    "autoload": null,
+    "sha256": "63961deed3a22ed4a3e6ee275d2d2eed2cb69d529f6007eb6b8e96e332f2aedf"
+  },
+  {
+    "path": "bots/farm/nation/supplies-to-spin.ts",
+    "kind": "bots",
+    "name": "Nation supplies (Swindle)",
+    "desc": "Kill Escherion for Relic of Chaos and spin Supplies to the Wheel of Chance until the reagents are full.",
+    "autoload": null,
+    "sha256": "521a765f2d7b965b1dab64cccd435113fb1a74baf755673296a9c5068967d14e"
+  },
+  {
+    "path": "bots/farm/nation/swindles-return-policy.ts",
+    "kind": "bots",
+    "name": "Swindle's Return Policy",
+    "desc": "Spin the wheel for Unidentified stones, then turn them into Swindle's Return Policy: the Nation reagent rows and Receipts of Swindle, one row a turn-in.",
+    "autoload": null,
+    "sha256": "20abafc7be40bb625362be64fb2e4fe7ae7ec06d94c9b9973c95d2824f691b53"
+  },
+  {
+    "path": "bots/farm/nation/the-assistant.ts",
+    "kind": "bots",
+    "name": "The Assistant",
+    "desc": "Buy War-Torn Memorabilia from Yulgar and spin The Assistant until the whitelisted drops are held.",
+    "autoload": null,
+    "sha256": "21996430527c3448ea0b61df111b6b38514c09882fb5fe5cdde3cca9326cf8de"
+  },
+  {
+    "path": "bots/farm/nation/totems.ts",
+    "kind": "bots",
+    "name": "Totem of Nulgath",
+    "desc": "Turn Totem of Nulgath (726) in from 25 Essence of Nulgath and one Taro's Manslayer a totem: Dark Makai and the Taro Blademaster in tercessuinotlim.",
+    "autoload": null,
+    "sha256": "dabe69a97e20543eba6e0ecc550e6e929265634c18b14d5fd25e0ebf639fea4f"
+  },
+  {
+    "path": "bots/farm/nation/uni-34.ts",
+    "kind": "bots",
+    "name": "Unidentified 34",
+    "desc": "Farm Willpower Extraction (5258) for Unidentified 34: the Nulgath gold shops, the wheel, and the Facebreakers and Totem chains behind it.",
+    "autoload": null,
+    "sha256": "9e22b9a7f512ab1096d76fcbe082622e9ddf0d1c3f236876a78d9bf6dbf03766"
+  },
+  {
+    "path": "bots/farm/shadowbattleon-leveling.ts",
+    "kind": "bots",
+    "name": "Shadow Battleon leveling",
+    "desc": "The Triad of Doom medal quests in shadowbattleon: 9421, 9422 and 9426 registered, the r11 room cleared, and the XP turn-ins riding along to level 100.",
+    "autoload": null,
+    "sha256": "d6d866305e2dd3c5ff4f8eec7fcef4e0296873106746eb9036894d93fed3d4d4"
+  },
+  {
+    "path": "bots/farm/soul-searching.ts",
+    "kind": "bots",
+    "name": "Soul Searching",
+    "desc": "Turn Soul Searching (939) in for Undead Essence and spin Essential Essences (2082) and Bust some Dust (2083) until the Spirit Orb stack is full.",
+    "autoload": null,
+    "sha256": "3b19495258bb7521c1607f1ccd7dabbefe49ec53e9000f170ac6d63cc84b4033"
+  },
+  {
+    "path": "bots/farm/void-aura.ts",
+    "kind": "bots",
+    "name": "Void Aura",
+    "desc": "Farm Void Auras to a full 7500 stack through 4439 (SDKA), 4438 (member) or 4432 (free).",
+    "autoload": null,
+    "sha256": "c9715a94ccfb87ba1ed6ff97122c3d79f3b3a5a90906217fb0e2908fb03f5680"
+  },
+  {
+    "path": "bots/farm/void-lodestone.ts",
+    "kind": "bots",
+    "name": "Void Lodestone",
+    "desc": "Buy the Void Lodestone in doomwood: the ??? off The Dark Box, the Ebony Chest keys into an Arcane Lodestone, and the Mercury Elixir.",
+    "autoload": null,
+    "sha256": "97191d1dd103257f51cac6ce776afdbca235d919b5c900978a50cc91e392e855"
+  },
+  {
+    "path": "bots/forge/01-forge-cape.ts",
+    "kind": "bots",
+    "name": "Forge cape enhancement",
+    "desc": "Unlock the Forge cape enhancement with the four Infernal wings.",
+    "autoload": null,
+    "sha256": "07ed58a8273fc0514c182179cd83a28b0ad6468038518a614a40553b9fefb001"
+  },
+  {
+    "path": "bots/forge/01-forge-helm.ts",
+    "kind": "bots",
+    "name": "Forge helmet enhancement",
+    "desc": "Unlock the Forge helmet enhancement with the four Chaos Lord weapons.",
+    "autoload": null,
+    "sha256": "47e2088537d6e3e3e7ef9d5b5ffeba10fb21c9e7fa160335f611b5a9f7bd07c8"
+  },
+  {
+    "path": "bots/forge/01-forge-weapon.ts",
+    "kind": "bots",
+    "name": "Forge weapon enhancement",
+    "desc": "Unlock the Forge weapon enhancement with the four Chaos Lord helms.",
+    "autoload": null,
+    "sha256": "182eeed25f35e4cc05f551f0e3f3bcccbc46ae15cdc0f90177abeeda4fc0422d"
+  },
+  {
+    "path": "bots/forge/02-cape-absolution.ts",
+    "kind": "bots",
+    "name": "Absolution",
+    "desc": "Unlock the Absolution Forge cape enhancement: 150 Slimed Sigil, then the Ascended Paladin pair from the Rift shop.",
+    "autoload": null,
+    "sha256": "c319a1d2167be10c4b1d8e56b9d73733c966a2286ddb3f52f3ed28c752ec1351"
+  },
+  {
+    "path": "bots/forge/02-helm-vim.ts",
+    "kind": "bots",
+    "name": "Vim",
+    "desc": "Unlock the Vim Forge helm enhancement.",
+    "autoload": null,
+    "sha256": "66ac596653ff8617221701353b688fcf9461e6af7ab246c619b2dbac78fe3a2b"
+  },
+  {
+    "path": "bots/forge/02-weapon-lacerate.ts",
+    "kind": "bots",
+    "name": "Lacerate",
+    "desc": "Unlock the Lacerate Forge weapon enhancement.",
+    "autoload": null,
+    "sha256": "7ad8d959d2275f3fdda9d565da02e332bd06cb5b6cb9b70726e4e2c300eafab0"
+  },
+  {
+    "path": "bots/forge/03-cape-vainglory.ts",
+    "kind": "bots",
+    "name": "Vainglory",
+    "desc": "Unlock the Vainglory Forge cape enhancement: the five Awe relics off the Armor of Awe fragment quests, then quest 8744.",
+    "autoload": null,
+    "sha256": "4c31703bdeac0967e494bd27c83440db3d5e5cc3b0280cf0287c59a8a39c1c24"
+  },
+  {
+    "path": "bots/forge/03-helm-examen.ts",
+    "kind": "bots",
+    "name": "Examen",
+    "desc": "Unlock the Examen Forge helm enhancement.",
+    "autoload": null,
+    "sha256": "d7acc58c8c041a7c1592ee4c402f00c79964ec3053384c77b9b959f48dad88fc"
+  },
+  {
+    "path": "bots/forge/03-weapon-smite.ts",
+    "kind": "bots",
+    "name": "Smite",
+    "desc": "Unlock the Smite Forge weapon enhancement (quest 8740): Escherion's Chaotic Power, the Ultra Battle Gem's Gem Power, the Pure Shadowscythes' Empowered Essence, Death's Power and ten Power Tonics.",
+    "autoload": null,
+    "sha256": "6ec11ad55d1d1254ffa90a81a604b28d0a27d54eb3bbcdfbbc7354f9bd70ef20"
+  },
+  {
+    "path": "bots/forge/04-cape-avarice.ts",
+    "kind": "bots",
+    "name": "Avarice",
+    "desc": "Unlock the Avarice Forge cape enhancement: 50 Indulgence and 50 Penance into quest 8745.",
+    "autoload": null,
+    "sha256": "b989b957d9ce4a272194da5a6c7b530e7c282c25bac4b1a4dec9b7406fd399df"
+  },
+  {
+    "path": "bots/forge/04-helm-anima.ts",
+    "kind": "bots",
+    "name": "Anima",
+    "desc": "Unlock the Anima Forge helm enhancement: the Warrior class from Classhalla and 650 Ethereal Essence from the Tower of Doom's floor 8.",
+    "autoload": null,
+    "sha256": "a0a7e47e5e18795a63f582df0f007a333770a52e1f41ac33174ee4bd251ff915"
+  },
+  {
+    "path": "bots/forge/04-weapon-praxis.ts",
+    "kind": "bots",
+    "name": "Praxis",
+    "desc": "Unlock the Praxis Forge weapon enhancement: three shop armors, the Dragon Rogue off Ektorax and the DragonSoul Shinobi for 100 Dragon Shinobi Tokens, into quest 9171.",
+    "autoload": null,
+    "sha256": "a9718ceced4e296f8f51aac01173d75e1d3df30bde13f561f6b33df8767a4f1f"
+  },
+  {
+    "path": "bots/forge/05-cape-penitence.ts",
+    "kind": "bots",
+    "name": "Penitence",
+    "desc": "Unlock the Penitence Forge cape enhancement: Yulgar's Worst Nightmare for the Night Mare Scythe, then the Legion Lich Lord, Warlord Icewing and the ArchFiend DragonLord for quest 8822.",
+    "autoload": null,
+    "sha256": "02e056cefad0e6cd4a01e9c897c616fc7d290071f499f5d85c9d2f66daa613b8"
+  },
+  {
+    "path": "bots/forge/05-helm-pneuma.ts",
+    "kind": "bots",
+    "name": "Pneuma",
+    "desc": "Unlock the Pneuma Forge helm enhancement: the Mage class from Classhalla and 650 Ethereal Essence from the Tower of Doom's floor 8.",
+    "autoload": null,
+    "sha256": "fa555450874c3bd9b1b7e9490d362bd925ea7dd157e55be6df1503818bcdc3bd"
+  },
+  {
+    "path": "bots/forge/05-weapon-heros-valiance.ts",
+    "kind": "bots",
+    "name": "Hero's Valiance",
+    "desc": "Unlock the Hero's Valiance forge weapon enhancement: the Eternity Blade off Slugbutter, the ArchPaladin Armor off the dark throne, and the saga pieces quest 8741 accepts only when they are already owned.",
+    "autoload": null,
+    "sha256": "8cf3309649531aefdc245f602a388c8f23711f21e9c9750c6d89dc96edad02a4"
+  },
+  {
+    "path": "bots/forge/06-cape-lament.ts",
+    "kind": "bots",
+    "name": "Lament",
+    "desc": "Unlock the Lament Forge cape enhancement: Smoldur's Flame Hearts, ULTRA Sepulchure's Doom Heart and the Mutated Plague's Bloodless Hearts behind the HazMat Suit, for quest 8823.",
+    "autoload": null,
+    "sha256": "bf0f67abca2ca7269a5c89e6b4bcc28272990a9a7cba7e7ae728e64acfbad5ea"
+  },
+  {
+    "path": "bots/forge/06-weapon-arcanas-concerto.ts",
+    "kind": "bots",
+    "name": "Arcana's Concerto",
+    "desc": "Unlock the Arcana's Concerto forge weapon enhancement: the Prince Darkon's Poleaxe and the reconstructed debris quest 8742 accepts only when owned, plus the ten ultra insignias it spends.",
+    "autoload": null,
+    "sha256": "1856a80e0fd96e04a83192285bfd28f49bb79da067b2845045a6750c0f266846"
+  },
+  {
+    "path": "bots/forge/07-weapon-acheron.ts",
+    "kind": "bots",
+    "name": "Acheron",
+    "desc": "Unlock the Acheron Forge weapon enhancement: twenty Dark Potions off the Dark Box quest and The Mortal Coil off Nulgath, into quest 8820.",
+    "autoload": null,
+    "sha256": "2a133a2281b0a61342ebe45a89be3f7c5041c6535e297d687ed87575df919609"
+  },
+  {
+    "path": "bots/forge/08-weapon-elysium.ts",
+    "kind": "bots",
+    "name": "Elysium",
+    "desc": "Unlock the Elysium Forge weapon enhancement: farms the 15 Bones from the Void Realm, and stops naming the Blademaster Sword Scroll, the Archfiend Essence Fragments and The Divine Will it cannot farm.",
+    "autoload": null,
+    "sha256": "5653f0031b9a7d73b5efae3acc93bb9ab17b908af0336ea329e17c316e0dac6e"
+  },
+  {
+    "path": "bots/forge/09-weapon-dauntless.ts",
+    "kind": "bots",
+    "name": "Dauntless",
+    "desc": "Unlock the Dauntless forge weapon enhancement: the Malgor set quest 9172 accepts only when owned, the ShadowFlame blade built off twenty elemental cores, and the thirty-five ultra insignias the set and the hand-in spend.",
+    "autoload": null,
+    "sha256": "67876b6d53ae516f4c1a88f3f94745adc56cd494a625bc7383a83eba006119ff"
+  },
+  {
+    "path": "bots/forge/10-weapon-ravenous.ts",
+    "kind": "bots",
+    "name": "Ravenous",
+    "desc": "Unlock the Ravenous Forge weapon enhancement: turn 10 Roentgenium of Nulgath into a Gluttonous Maw at the Prime Fiend Shard's own shop, then hand it in at /forge.",
+    "autoload": null,
+    "sha256": "4f650bd1f6fc9450e6f453ff8197ef7e3eac9cbff4a291db166e0a09d8335950"
+  },
+  {
+    "path": "bots/items/apprentice-of-awe.ts",
+    "kind": "bots",
+    "name": "Apprentice of Awe",
+    "desc": "Finish The Dawn of Lore, then buy all four Apprentice of Awe pieces from Trissa.",
+    "autoload": null,
+    "sha256": "ebce7b32a28c0acfb366f3f1e760125de84a200de2ffe02baaa62828d2640aef"
+  },
+  {
+    "path": "bots/items/arch-doomknight-helm.ts",
+    "kind": "bots",
+    "name": "Arch DoomKnight Helm",
+    "desc": "Quest 6798 and the three quests under it, for the helm Verus DoomKnight's 9414 wants.",
+    "autoload": null,
+    "sha256": "89a10048d60c3eeaae6ffc49ea3ea8163000687bae3c659aa4c67ae14064c594"
+  },
+  {
+    "path": "bots/items/archfiend-enchanted-orbs.ts",
+    "kind": "bots",
+    "name": "ArchFiend Enchanted Orbs",
+    "desc": "Buy the ArchFiend Enchanted Orbs at Lae's shop: Unidentified 25 and 36, a hundred Fresh Souls, and the wheel's reagents.",
+    "autoload": null,
+    "sha256": "0cfeb02b955fd97d745948e5f37761454c03cea926e4d8eb56fbb92725e099e1"
+  },
+  {
+    "path": "bots/items/awe-armor/armor-of-awe.ts",
+    "kind": "bots",
+    "name": "Armor of Awe",
+    "desc": "Farm the five Awe relics off their fragment quests, then buy the Armor of Awe at shop 1129 in museum. Members take the Legendary tier, others the Armor of Awe tier; both need Blade of Awe rank 10.",
+    "autoload": null,
+    "sha256": "4c1eb3f25a0ee425e675bcb6ccec36bc965ea70c48763030d11d95029df0b36c"
+  },
+  {
+    "path": "bots/items/awe-armor/cape-of-awe.ts",
+    "kind": "bots",
+    "name": "Cape of Awe",
+    "desc": "Farm one Cape Fragment off Binky in doomvault and buy the Cape Relic and Cape of Awe at shop 1129 in museum. Members take the Legendary tier (4178), others the Armor of Awe tier (4180); both need Blade of Awe rank 10.",
+    "autoload": null,
+    "sha256": "0801e61d6cb3070d3e3ffa259092b56acaacdc976a2dcd741c3b1dc491860cab"
+  },
+  {
+    "path": "bots/items/awe-armor/helm-of-awe.ts",
+    "kind": "bots",
+    "name": "Helm of Awe",
+    "desc": "Farm ten Helm Fragments off Undead Raxgore in doomvaultb and buy the Helm Relic and Helm of Awe at shop 1129 in museum. Members take the Legendary tier (4175), others the Armor of Awe tier (4177); both need Blade of Awe rank 10.",
+    "autoload": null,
+    "sha256": "9d8f5545b07876b76f55ba392d48455fbd18616832fc7815fc6708f89f283194"
+  },
+  {
+    "path": "bots/items/awescended.ts",
+    "kind": "bots",
+    "name": "Awescended",
+    "desc": "Farm 50 Bin Jett's Salvaged Armor Parts, turn in Awe-scention (8042, consuming the five pieces) and buy the Awescended set at shop 1994 in museum. Needs level 100 and quests 8035-8041 done.",
+    "autoload": null,
+    "sha256": "699310474cf8719b321c305d3a4604b04226675f367c8de3aebc177bb56af581"
+  },
+  {
+    "path": "bots/items/blade-of-awe.ts",
+    "kind": "bots",
+    "name": "Blade of Awe",
+    "desc": "Find the five Blade pieces, farm the Blade of Awe faction, then buy the Blade from the museum.",
+    "autoload": null,
+    "sha256": "471a6803a17e1423200a4cd83ff6c47056516c3322aeb36923b449b20420844d"
+  },
+  {
+    "path": "bots/items/blinding-light-of-destiny.ts",
+    "kind": "bots",
+    "name": "Blinding Light of Destiny",
+    "desc": "Build the Blinding Light of Destiny through the Doomwood forge chain.",
+    "autoload": null,
+    "sha256": "2abee77e03c48171542d62976ccea7e7c06fb5ba4136935576b1a45bf91a6604"
+  },
+  {
+    "path": "bots/items/blood-ranger.ts",
+    "kind": "bots",
+    "name": "Blood Ranger",
+    "desc": "Merge Blood Ranger at Dilligas' Nulgath Diamond shop in evilwarnul: four wheel reagents and ten Blood Gems.",
+    "autoload": null,
+    "sha256": "b761dd2dac3940058f057f9b56fb1ea30eb6ff88f559f4885ffb27904d3dc1a6"
+  },
+  {
+    "path": "bots/items/burning-blade-of-abezeth.ts",
+    "kind": "bots",
+    "name": "Burning Blade Of Abezeth",
+    "desc": "Merge 41453 at the Celestial Champion shop (1474) in /celestialarena from 20 Champion Sash off Aranx and 3 Gold Voucher 500k.",
+    "autoload": null,
+    "sha256": "4193f9f125ffa60f2d9887466d6eab3f90cf515bfd6076a1432d9a9440fd3fae"
+  },
+  {
+    "path": "bots/items/doomtech-doomknight.ts",
+    "kind": "bots",
+    "name": "DoomTech DoomKnight",
+    "desc": "Merge 79599 at 2330 in doompirate from eight Gallaeon's Pieces of Eight.",
+    "autoload": null,
+    "sha256": "f1b8d3bba84b1d93393ecba9fdf81082b7c1547579226681601a0ffe936c533e"
+  },
+  {
+    "path": "bots/items/dragonblade-of-nulgath.ts",
+    "kind": "bots",
+    "name": "DragonBlade of Nulgath",
+    "desc": "The member-only Nulgath blade: the two Behemoth blades off Bludrut Brawl trophies, the three twisted rows from 765, and the Legion Fenrir rune for 766.",
+    "autoload": null,
+    "sha256": "5e6b5c6cb6853ea6817ad9f3c6ecd78b49d47541a330f95d67a54b6550677e3d"
+  },
+  {
+    "path": "bots/items/dragonlord-of-evil.ts",
+    "kind": "bots",
+    "name": "Dragonlord of Evil",
+    "desc": "Merge 77407 at 2259 in terminatemple from 60 Termina Sigils, 60 Void Auras and 100k of vouchers.",
+    "autoload": null,
+    "sha256": "d6c09dd528493b201789486aaaab914def765fc94033bd6d73f2e702198e418d"
+  },
+  {
+    "path": "bots/items/drakaths-armor.ts",
+    "kind": "bots",
+    "name": "Drakath's Armor",
+    "desc": "Turn in Build Drakath's Armor (3882) and buy both Original Drakath Armor and Drakath Armor at shop 994 in confrontation. Consumes one Blade of Awe; needs Chaos rank 10, BLoD, 3 Unidentified 13, Le Chocolat, 100 Treasure Chests, the Face of Chaos and 13 Dage's Scroll Fragments (one a day off quest 3596).",
+    "autoload": null,
+    "sha256": "4325a8c156cf59b9e6d9e91bbdc50254211842563f0c4cc6150b1b90f15d19ab"
+  },
+  {
+    "path": "bots/items/envenomed-edge.ts",
+    "kind": "bots",
+    "name": "Envenomed Edge of Nulgath",
+    "desc": "Merge the Envenomed Edge in voidrefuge: the Venomous Fang Blade's three intel drops and a museum click, then four wheel reagents.",
+    "autoload": null,
+    "sha256": "12a61df3ed32e56ff48e400230d61b1c704e77927e87acdaf5666639e8995ce6"
+  },
+  {
+    "path": "bots/items/envoy-of-kyanos.ts",
+    "kind": "bots",
+    "name": "Envoy of Kyanos",
+    "desc": "Farm the four icedungeon token tables and buy the Favored of Kyanos and Envoy of Kyanos armours from the Ice Dungeon shop.",
+    "autoload": null,
+    "sha256": "a7d4b2d4d1d245c107c1fbc6e2d3f9d11a54618728f59d4b7bb9b33bdafdeefc"
+  },
+  {
+    "path": "bots/items/fortitude-hubris.ts",
+    "kind": "bots",
+    "name": "Fortitude and Hubris",
+    "desc": "Walk the SpellBlade saga 6593-6606 for the Fortitude + Hubris daggers. Needs level 45.",
+    "autoload": null,
+    "sha256": "81734a868cb9a38a670c1ea40d25b0eee2b3759114ea32f19b96d8c3c6d50e97"
+  },
+  {
+    "path": "bots/items/higure.ts",
+    "kind": "bots",
+    "name": "Higure",
+    "desc": "Merge 79817 at the Deep Trobble Shop (2338) in /pirates from 66 of each Elegy of Madness material and 222 Bounty Hunter Dubloons.",
+    "autoload": null,
+    "sha256": "2a875da264faa1cd54cb4af6a9b165057bcfea196974b6acd75c2558adf4b6a1"
+  },
+  {
+    "path": "bots/items/malgors-armor-set.ts",
+    "kind": "bots",
+    "name": "Malgor's Armor Set",
+    "desc": "ShadowLord's Helm and Malgor the ShadowLord off quest 9127 in fireavatar: five Shadow of War materials, elemental cores and eighty-five vouchers into seven merge rows, then two turn-ins.",
+    "autoload": null,
+    "sha256": "98c79532d957d5b55843aa61e5a7df3278f8b994c920c439ad292372ef3f5d7a"
+  },
+  {
+    "path": "bots/items/mysterious-egg.ts",
+    "kind": "bots",
+    "name": "Mysterious Egg",
+    "desc": "Farm the seven Seven Deadly Dragons keys and hand in Mysterious Chest (6171) for the Mysterious Egg, choosing the egg over the Elemental DragonSlayer rows.",
+    "autoload": null,
+    "sha256": "c635ab0843dbe6f617b97409333d799c88f3bc71f8f1126d980e26dc8c8697ab"
+  },
+  {
+    "path": "bots/items/necrotic-sword-of-doom.ts",
+    "kind": "bots",
+    "name": "Necrotic Sword of Doom",
+    "desc": "Farm the Necrotic Sword of Doom through the shadowfall merge chain.",
+    "autoload": null,
+    "sha256": "b87b8819d364d71bf62bd6d3b7f9f37a2496b7d763bee8d873ad902897da1588"
+  },
+  {
+    "path": "bots/items/radiant-goddess-of-war.ts",
+    "kind": "bots",
+    "name": "Radiant Goddess of War",
+    "desc": "Quest 9184 at the Ultra Speaker: five war blades and a cloak into the Goddess Of War merge, fifty Malgor Insignia, and the six armors the quest accepts, for the Radiant Goddess of War armor.",
+    "autoload": null,
+    "sha256": "c52510e2afc45e4424ae97b9de2f1b46175629773cd16e6c98f29876d6b1771d"
+  },
+  {
+    "path": "bots/items/sepulchures-original-helm.ts",
+    "kind": "bots",
+    "name": "Sepulchure's Original Helm",
+    "desc": "The helm Verus DoomKnight's 9414 wants: free from the SDKA gift shop, or quest 6555 with its token chain.",
+    "autoload": null,
+    "sha256": "696d906b0755d3538d2352ecbfe2a11e58c0cfd6565a9ef7047ef878910e9fd7"
+  },
+  {
+    "path": "bots/items/shadow-dragon-defender.ts",
+    "kind": "bots",
+    "name": "Shadow Dragon Defender",
+    "desc": "Buy Shadow Dragon Defender at shop 1728 in mysteriousegg. Needs the Manticore Cub Pet from the Mysterious Egg hatching chain, which has no bot yet.",
+    "autoload": null,
+    "sha256": "a104ddcfece4d637929bf7266a48404663bc5d128a2426d843dccc058ad4da91"
+  },
+  {
+    "path": "bots/items/shadowreaper-of-doom.ts",
+    "kind": "bots",
+    "name": "ShadowReaper of Doom",
+    "desc": "Merge 17488 at 618 from 300 Mirror Realm Tokens and one Undead Paladin Token.",
+    "autoload": null,
+    "sha256": "50c9b6649f451be9232106d7a07b663df1a12c40935f698b5213f0704a2e36e5"
+  },
+  {
+    "path": "bots/items/silver-exalted-paladin.ts",
+    "kind": "bots",
+    "name": "Silver Exalted Paladin",
+    "desc": "Walk the five scrolls 7580-7586 for the Silver Exalted Paladin armor.",
+    "autoload": null,
+    "sha256": "2d8ebd181bedafb91b9ec1aac44e9a7d73d5d51ed498c16caa434c2d664d3d29"
+  },
+  {
+    "path": "bots/items/ultimate-weapon-kit.ts",
+    "kind": "bots",
+    "name": "Ultimate Weapon Kit",
+    "desc": "Farm Ultimate Weapon Kits (quest 2163, Iwak Temper) and unlock the 2162 and 2136 kit quests first. Refs' UltimateWeaponKit, with a plateau stop instead of a fixed cap.",
+    "autoload": null,
+    "sha256": "53ae565fa57109e23ec264426f8cad15fe51d3bc5d3b9d17f40474d80dc66a5a"
+  },
+  {
+    "path": "bots/items/vadens-helm.ts",
+    "kind": "bots",
+    "name": "Vaden's Helm",
+    "desc": "Farm 333 Vaden Helm Tokens off Vaden in bonecastlec and buy Vaden's Helm at shop 1242. The token has no quest id behind it, so the kill loop counts the token by name.",
+    "autoload": null,
+    "sha256": "55d81a44e2741bf1261495aec4ddb9e45d89d38210f46d6d41a8c1dff747ed28"
+  },
+  {
+    "path": "bots/items/valoths-cannon.ts",
+    "kind": "bots",
+    "name": "Valoth's Cannon of Doom",
+    "desc": "Trade four earthstorm chips for the Rainbow Moonstone (7291), turn in 7290 for the Floozer, buy the Broken Cannon and Peanut, and turn in Cannon Restoration (8043).",
+    "autoload": null,
+    "sha256": "ef32f08531fc9b3b9e1adac46fe06868626195ba768671c56f12d45d90ff7f97"
+  },
+  {
+    "path": "bots/items/void-soul-of-nulgath.ts",
+    "kind": "bots",
+    "name": "Void Soul of Nulgath",
+    "desc": "Quest 7899 The Swirling Abyss Gathers, turned in for its Void Soul of Nulgath row. Six permanent reagents, all of them wheel rows.",
+    "autoload": null,
+    "sha256": "7292b0a53e09b53bcd5f26fb6bebc23f6a6f4de9ad7b657a92b188b74603f0eb"
+  },
+  {
+    "path": "bots/join-the-legion.ts",
+    "kind": "bots",
+    "name": "Join the Legion",
+    "desc": "Buy the Undead Warrior, walk the five initiation quests and buy the Undead Champion that makes the character Legion.",
+    "autoload": null,
+    "sha256": "5a3f53acefaf9b474701f3ed8a268ae24b8ba0662b2c19ff9f08fae1df31b005"
+  },
+  {
+    "path": "bots/rep/arcangrove.ts",
+    "kind": "bots",
+    "name": "Arcangrove reputation",
+    "desc": "Farm the Arcangrove repeatable quests until the faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "b40c05987acc22d50d9d868fafafdb33179729a757e86cae77eb205c67a5f866"
+  },
+  {
+    "path": "bots/rep/blacksmithing.ts",
+    "kind": "bots",
+    "name": "Blacksmithing reputation",
+    "desc": "Rank 10 Blacksmithing: the lost-sock quest to rank 4, then Monster Machining's hydra scales, Dread Klunk trophies and a Creature Shard per turn-in.",
+    "autoload": null,
+    "sha256": "995016d63937d1087b86e614e912987447be063be50309116e8e3599e22e5e82"
+  },
+  {
+    "path": "bots/rep/blade-of-awe.ts",
+    "kind": "bots",
+    "name": "Blade of Awe reputation",
+    "desc": "Farm the Blade of Awe faction to rank 10 by re-turning in Find the Hilt! on the Skeletal Vikings in the Castle Undead, after opening the quest chain.",
+    "autoload": null,
+    "sha256": "5613197b0de2012a2c429783e8178b54a537458ef430764b0369fd8ef0e07544"
+  },
+  {
+    "path": "bots/rep/brightoak.ts",
+    "kind": "bots",
+    "name": "Brightoak reputation",
+    "desc": "Farm quest 4667 Unlocking the Guardian's Mouth in elfhame until Brightoak reputation reaches rank 10.",
+    "autoload": null,
+    "sha256": "602fe6fd00d94a7091316b12e1f662cc22c82df75a162d1a1482cc93a99d6d8f"
+  },
+  {
+    "path": "bots/rep/chaos.ts",
+    "kind": "bots",
+    "name": "Chaos reputation",
+    "desc": "Farm the repeatable Embrace Your Chaos quest in mountdoomskull until the faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "7756c9804c56a5dfa7008d610ae8cdc61d56308dba1a6623a280bcefdcb20d33"
+  },
+  {
+    "path": "bots/rep/dwarfhold.ts",
+    "kind": "bots",
+    "name": "Dwarfhold reputation",
+    "desc": "Farm Warm and Furry and Shell Shock in the Pines until the Dwarfhold faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "abe7a8492e699e5e5cda8169ddc64dde872d77bbbed9ef525d02e7386b77e94c"
+  },
+  {
+    "path": "bots/rep/embersea.ts",
+    "kind": "bots",
+    "name": "Embersea reputation",
+    "desc": "Farm the Embersea faction to rank 10 \u2014 Spreading Like Wildfire in Pyrewatch when the story reaches it, Slay the Blazebinders in Fireforge before that.",
+    "autoload": null,
+    "sha256": "9cdce3ef6ac4008083e1c2b8ddb7cc66885bcffbe23236af20be414c8d5a0993"
+  },
+  {
+    "path": "bots/rep/eternal.ts",
+    "kind": "bots",
+    "name": "Eternal reputation",
+    "desc": "Farm quest 5198 Sphynxes are Riddled With Gems in fourdpyramid until Eternal reputation reaches rank 10 \u2014 the rank the Eternal Inversionist row wants.",
+    "autoload": null,
+    "sha256": "a25745401a966fc4f0fca58503a6ca35568685462ed29a12794d3b905e9a367c"
+  },
+  {
+    "path": "bots/rep/evil.ts",
+    "kind": "bots",
+    "name": "Evil reputation",
+    "desc": "Farm the Evil faction to rank 10: Slimes to rank 4, then the bone quests.",
+    "autoload": null,
+    "sha256": "265355347201b0e45efa161fc49a73c2173dc124c156be168b22f6cb535d4132"
+  },
+  {
+    "path": "bots/rep/fishing.ts",
+    "kind": "bots",
+    "name": "Fishing reputation",
+    "desc": "Turn in Favor for Faith for dynamite, then cast at the fishing map until the Fishing faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "5312961c7c69b67f31d044bee63d96b07570aa4f9a489c6b8ba207f636497859"
+  },
+  {
+    "path": "bots/rep/glacera.ts",
+    "kind": "bots",
+    "name": "Glacera reputation",
+    "desc": "Farm the four Icewind War medal quests in the war room until the Glacera faction reaches rank 10, the rank the Ice Dungeon gate and the Frost SpiritReaver quests ask for.",
+    "autoload": null,
+    "sha256": "57de975a5b5426de2670b5da0f3a1150848822bb5c06020b821ecee8efea983c"
+  },
+  {
+    "path": "bots/rep/good.ts",
+    "kind": "bots",
+    "name": "Good reputation",
+    "desc": "Farm the Good faction to rank 10: slimes to rank 4, then the sewer or tomb quests, or the PoisonForest loyalty quest once that story is done.",
+    "autoload": null,
+    "sha256": "f7b142b42c30099fe2bb8e445febc2a3846b40c87a766220ec89d8f5bf5e340b"
+  },
+  {
+    "path": "bots/rep/grimskull-trolling.ts",
+    "kind": "bots",
+    "name": "Grimskull Trolling reputation",
+    "desc": "Clear the Grimgaol dungeon for its repeatable gaol quest until Grimskull Trolling reaches rank 10.",
+    "autoload": null,
+    "sha256": "2d8b9c5b2b8c8c3736cb785baef60c8667a0ca36b3caf249ebc04d423008afcc"
+  },
+  {
+    "path": "bots/rep/loremaster.ts",
+    "kind": "bots",
+    "name": "Loremaster reputation",
+    "desc": "Farm Loremaster reputation to rank 10, using the member route when available.",
+    "autoload": null,
+    "sha256": "bf48bfa022e2cb89b49b913d5a76401b193bf14dc33e18d7ee2155549cca02bc"
+  },
+  {
+    "path": "bots/rep/lycan.ts",
+    "kind": "bots",
+    "name": "Lycan reputation",
+    "desc": "Farm Sanguine in the Lycan map on the repeatable quest 537 until the Lycan faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "f48e1c305ca76d93775b43d9b043454e3e6133c74dad86665b3973474e2d0604"
+  },
+  {
+    "path": "bots/rep/mysterious-dungeon.ts",
+    "kind": "bots",
+    "name": "Mysterious Dungeon reputation",
+    "desc": "Farm the repeatable Cursed Artifact Shop quest until the faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "c63d78f5fc914afae18c61e4357650d4cbc023e579df925b99f8a2555631bd2d"
+  },
+  {
+    "path": "bots/rep/mythsong.ts",
+    "kind": "bots",
+    "name": "Mythsong reputation",
+    "desc": "Farm the repeatable Sugar, Sugar quest until Mythsong reputation reaches rank 10.",
+    "autoload": null,
+    "sha256": "eeb5d890b5ce8db97f0600c08b4edd86dbdce6c31bebc293577dd0f535a53137"
+  },
+  {
+    "path": "bots/rep/sandsea.ts",
+    "kind": "bots",
+    "name": "Sandsea reputation",
+    "desc": "Farm the five Sandsea repeatables until the faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "8ba9d918bff124a3bc01d1f9f8c4b2fdbb2bba9afd6e19cfd59658c2397e95a4"
+  },
+  {
+    "path": "bots/rep/somnia.ts",
+    "kind": "bots",
+    "name": "Somnia reputation",
+    "desc": "Farm the three repeatable Somnia quests until the faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "6c58f6842a0fc8ce6f4e32fd3f9baaee2b80cb4d9687ec8f1d96cc1aeff4df5f"
+  },
+  {
+    "path": "bots/rep/spellcrafting.ts",
+    "kind": "bots",
+    "name": "SpellCrafting reputation",
+    "desc": "Farm SpellCrafting reputation to rank 10 with the ink scroll quests.",
+    "autoload": null,
+    "sha256": "4d3c2f5f10fb67a24a3ece87b99df81f13a383cd41e802daeffd79585c0229c9"
+  },
+  {
+    "path": "bots/rep/swordhaven.ts",
+    "kind": "bots",
+    "name": "Swordhaven reputation",
+    "desc": "Farm the seven Swordhaven castle repeatables until the faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "fab6b23f9bc7ac463b29cf23ea5e5ed4d36dd77197363b1b20da077c19312559"
+  },
+  {
+    "path": "bots/rep/vampire.ts",
+    "kind": "bots",
+    "name": "Vampire reputation",
+    "desc": "Farm Twisted Paw in Safiria on the repeatable quest 522 until the Vampire faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "51cc0725f94a8395422d5b546c6537d2837e597942a6cb3288ec62e15979e5b3"
+  },
+  {
+    "path": "bots/rep/yokai.ts",
+    "kind": "bots",
+    "name": "Yokai reputation",
+    "desc": "Farm the repeatable Pockey Challenge quest until the faction reaches rank 10.",
+    "autoload": null,
+    "sha256": "52e178f324c88afb7ce711157d5d5b4dad1fda463d4c5b5b0a9ec3c2609825b7"
+  },
+  {
+    "path": "bots/story/7-deadly-dragons/hatch-the-egg.ts",
+    "kind": "bots",
+    "name": "Hatch the Egg",
+    "desc": "Summer-2015-free Seven Deadly Dragons side story: feed the void larva, cast the spell, and hatch the egg (slot 308, 6901 through 6914) for the Manticore Cub Pet.",
+    "autoload": null,
+    "sha256": "4c4f3e534d739a101b7deb2cfc2856b60234041d788159ba494330605b437260"
+  },
+  {
+    "path": "bots/story/age-of-ruin/01-termina-temple.ts",
+    "kind": "bots",
+    "name": "Termina Temple",
+    "desc": "Complete the Termina Temple chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "7907ba9c14a88c45f81340e7d7addbd45fc14521b3a4f1d7c861d3aca2035213"
+  },
+  {
+    "path": "bots/story/age-of-ruin/02-ashray-village.ts",
+    "kind": "bots",
+    "name": "Ashray Village",
+    "desc": "Complete the Ashray Village chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "543f5b52ece9090b86ee2bdea82ae7e7b60823238ea2478002849c1a65f00b00"
+  },
+  {
+    "path": "bots/story/age-of-ruin/03-sunlight-zone.ts",
+    "kind": "bots",
+    "name": "Sunlight Zone",
+    "desc": "Complete the Sunlight Zone chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "60da5c25eae620b95cea1e12b553ec1dbbd363fffa9fee8969c9772cd0efed4f"
+  },
+  {
+    "path": "bots/story/age-of-ruin/04-twilight-zone.ts",
+    "kind": "bots",
+    "name": "Twilight Zone",
+    "desc": "Complete the Twilight Zone chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "15ee235aab2036432f7bdc76ef08c527283794062026ade95910977e094b0767"
+  },
+  {
+    "path": "bots/story/age-of-ruin/05-yulgar-aria.ts",
+    "kind": "bots",
+    "name": "Yulgar Aria",
+    "desc": "Complete the Yulgar Aria chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "3ead53d5ceaefc906ff7368bd787d16307ec4fe6dc96ba17b8efedf1a6bf9a18"
+  },
+  {
+    "path": "bots/story/age-of-ruin/06-midnight-zone.ts",
+    "kind": "bots",
+    "name": "Midnight Zone",
+    "desc": "Complete the Midnight Zone chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "0239732d04d6ca3be0fa0e3c2287dc579c3d922118cf3743f87b2d47c1c1bc07"
+  },
+  {
+    "path": "bots/story/age-of-ruin/07-abyssal-zone.ts",
+    "kind": "bots",
+    "name": "Abyssal Zone",
+    "desc": "Complete the Abyssal Zone chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "51a4fc62a936cef789bd269b15ecf6fed2594c0e889e22c5c312a4b79dd996d5"
+  },
+  {
+    "path": "bots/story/age-of-ruin/08-deep-water.ts",
+    "kind": "bots",
+    "name": "Deep Water",
+    "desc": "Complete the Deep Water chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "0cb7cd865ff39556e06e891daae7470030c5c065231ba2f47ce8d35f350bc032"
+  },
+  {
+    "path": "bots/story/age-of-ruin/09-sea-voice.ts",
+    "kind": "bots",
+    "name": "Sea Voice",
+    "desc": "Complete the Sea Voice chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "e4b276f5540852cc3ff70b1bcb89af4a14714b86dad4c9ff67aebf5734cb1c0e"
+  },
+  {
+    "path": "bots/story/age-of-ruin/10-balemorale.ts",
+    "kind": "bots",
+    "name": "Balemorale",
+    "desc": "Complete the Balemorale chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "ae1bf1c70d035a4192bc4080036b0514279769ba4220d508e85bbb2628f2ea05"
+  },
+  {
+    "path": "bots/story/age-of-ruin/11-castle-eblana.ts",
+    "kind": "bots",
+    "name": "Castle Eblana",
+    "desc": "Complete the Castle Eblana chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "01350c5ea7c369ac560407bf152de9a1b573c0108abfda91deee6dc9958b9714"
+  },
+  {
+    "path": "bots/story/age-of-ruin/12-loughshine.ts",
+    "kind": "bots",
+    "name": "Loughshine",
+    "desc": "Complete the Loughshine chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "cb0044406b434467dcec0ef491a9f1f2b570bcf8633f76b97312df7eee3d3a3e"
+  },
+  {
+    "path": "bots/story/age-of-ruin/13-naoise-grave.ts",
+    "kind": "bots",
+    "name": "Naoise Grave",
+    "desc": "Complete the Naoise Grave chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "fab7f7dbc42060119802a80251f4d582d9b550064f630fdace231ac990a231a4"
+  },
+  {
+    "path": "bots/story/age-of-ruin/14-lia-tara-hill.ts",
+    "kind": "bots",
+    "name": "Lia Tara Hill",
+    "desc": "Complete the Lia Tara Hill chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "f7ddc78d1cd22908ac492ce4c6445d282045d83f2279e0adffa6edee6b1691db"
+  },
+  {
+    "path": "bots/story/age-of-ruin/15-castle-gaheris.ts",
+    "kind": "bots",
+    "name": "Castle Gaheris",
+    "desc": "Complete the Castle Gaheris chapter of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "744cebd8542fe320a0958ee3f1d9ea0bf045f93743efeb8719ec5d00024bd42d"
+  },
+  {
+    "path": "bots/story/age-of-ruin/16-cold-thunder.ts",
+    "kind": "bots",
+    "name": "Cold Thunder",
+    "desc": "Complete Cold Thunder and Tell-Tale Heart, the tail of the Age of Ruin saga.",
+    "autoload": null,
+    "sha256": "700c058d66753fcc09eaf4cb665ae880b6e116cd2f31d047046874d6e3620d1c"
+  },
+  {
+    "path": "bots/story/banished.ts",
+    "kind": "bots",
+    "name": "Banished",
+    "desc": "Walk the Banished saga: Hikari's six tasks and the Diabolical chain, then Knave1's route to the Void and the Desterrat Moya.",
+    "autoload": null,
+    "sha256": "cd8c36ebbec47c8256521aab9c79958fabe15a5a2c3ed8bb2ecf9f918c738b8d"
+  },
+  {
+    "path": "bots/story/battle-under.ts",
+    "kind": "bots",
+    "name": "Battle Under",
+    "desc": "Complete the Battle Under saga from A to E in one run.",
+    "autoload": null,
+    "sha256": "733f4ff88b5825d1aa026dcb62e4e9dc5c1f0e946ea8209e9ac3a5a92853935c"
+  },
+  {
+    "path": "bots/story/brightoak.ts",
+    "kind": "bots",
+    "name": "Brightoak",
+    "desc": "Complete the Brightoak arc of the Queen of Monsters saga: Rivensylth, the Brightoak Grove, Elfhame, Darkheart and Gaiazor, through the four Guardian runes and the Ravinos and Lapis token chains.",
+    "autoload": null,
+    "sha256": "62816396aca080959f14f6eafe22699c4437b73c8ff00c5bf63ae09d2b7915af"
+  },
+  {
+    "path": "bots/story/chaos-lords/01-prologue.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Prologue",
+    "desc": "Complete the Prologue chapter that opens the Chaos Saga.",
+    "autoload": null,
+    "sha256": "0bbc16bd8ad33d7c190a7123c796b7b9cafa8eb5a715b27ba5e12ad4822b1440"
+  },
+  {
+    "path": "bots/story/chaos-lords/02-escherion.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Escherion",
+    "desc": "Complete the Escherion chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "33b704c99a7714e27441348a8bf86cb6fdcec0b9530d0982a0316e33a5832e90"
+  },
+  {
+    "path": "bots/story/chaos-lords/03-vath.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Vath",
+    "desc": "Complete the Vath chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "c72c0ec60020484bd7918671cec3b0ba244a5c68be9a000ba0cf5eef1ddff8a5"
+  },
+  {
+    "path": "bots/story/chaos-lords/04-kitsune.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Kitsune",
+    "desc": "Complete the Kitsune chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "c152d3d1cca8318ac836f0cae630da19ec8d9d7714b4ca2cc0bd2186e5ef0d13"
+  },
+  {
+    "path": "bots/story/chaos-lords/05-wolfwing.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Wolfwing",
+    "desc": "Complete the Wolfwing chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "8a3f54926e769b520ea7eec88437c3342534e6da899d2b51f52ce5c152134f8b"
+  },
+  {
+    "path": "bots/story/chaos-lords/06-kimberly.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Kimberly",
+    "desc": "Complete the Kimberly chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "5614c7228f93784dc79013ec7a53327f5d55291f7dd3b8d5a80b311dead34e67"
+  },
+  {
+    "path": "bots/story/chaos-lords/07-ledgermayne.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Ledgermayne",
+    "desc": "Complete the Ledgermayne chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "ad9782269122e965ce6bea3cce687b8fb97763a62bd59a2c6e97a8b1a40028cd"
+  },
+  {
+    "path": "bots/story/chaos-lords/08-tibicenas.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Tibicenas",
+    "desc": "Complete the Tibicenas chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "906d9820324a6c31950fb252aa64ed36d2adef5133d66e0ea93bcd89bc795149"
+  },
+  {
+    "path": "bots/story/chaos-lords/09-khasaanda-horc.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Khasaanda (Horc path)",
+    "desc": "Complete the Khasaanda chapter of the Chaos Saga along the Horc path.",
+    "autoload": null,
+    "sha256": "ac6a3834cad622fd227ec65a221384a43a7bae88811192eceda3fa76177a9011"
+  },
+  {
+    "path": "bots/story/chaos-lords/10-iadoa.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Iadoa",
+    "desc": "Complete the Iadoa chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "e21dcbf4135fe51cb814e089e6ed255d88185d358f674b005b910f9abe1bc82d"
+  },
+  {
+    "path": "bots/story/chaos-lords/11-lionfang.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Lionfang",
+    "desc": "Complete the Lionfang chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "98914525f7d16c65099582c33a87af81304d98c832940731a2e89ec8f9e94ddf"
+  },
+  {
+    "path": "bots/story/chaos-lords/12-xiang.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Xiang",
+    "desc": "Complete the Xiang chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "9b82628b9af02110ca4ecd2c6c08366c83df0b02dcbe7f883580ff837d63cf34"
+  },
+  {
+    "path": "bots/story/chaos-lords/13-alteon.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Alteon",
+    "desc": "Complete the Alteon chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "e50f292ec719135294c599d419a996df6d6222baeb56de179a510de6fb8e3bd2"
+  },
+  {
+    "path": "bots/story/chaos-lords/14-hero.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Hero",
+    "desc": "Complete the final Hero chapter of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "bfbdf6bd790c16880c0459b4045365e55dce79ab4188fbe73763b0013c4ffb8e"
+  },
+  {
+    "path": "bots/story/chaos-lords/15-khasaanda-troll.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Khasaanda (Troll path)",
+    "desc": "Complete the alternate Khasaanda path of the Chaos Saga, along the Troll side.",
+    "autoload": null,
+    "sha256": "dfb574f4b5d9e730cf89e1df9fba34c8df49aca6e8ff97c6530dba54202dcaff"
+  },
+  {
+    "path": "bots/story/chaos-lords/16-extra.ts",
+    "kind": "bots",
+    "name": "Chaos Saga - Chaos Saga Extra",
+    "desc": "Complete the Falconreach Tower epilogue of the Chaos Saga.",
+    "autoload": null,
+    "sha256": "bc71c06244ff83019486dea0c84df5ce44f4d31a32cd9f0bca4d1ddc4f7bd701"
+  },
+  {
+    "path": "bots/story/djinn-gate/01-recovery.ts",
+    "kind": "bots",
+    "name": "Djinn Gate - Recovery",
+    "desc": "Djinn Gate saga: recover the five relic sets, quests 6153-6157.",
+    "autoload": null,
+    "sha256": "fda9fedd5379a821d3b4f5e2d7bd72e788cefd4fa5a783bfedfb0baff32dd437"
+  },
+  {
+    "path": "bots/story/djinn-gate/02-seal-and-armor.ts",
+    "kind": "bots",
+    "name": "Djinn Gate - Seal and Armor",
+    "desc": "Djinn Gate saga: Potent Mana, Break the Seal and the Armor of Zular itself, quests 6158-6162.",
+    "autoload": null,
+    "sha256": "a6fb0a291875cee01a0f05ce8556451b2876024477a0a8bd63e77e76b9660442"
+  },
+  {
+    "path": "bots/story/djinn-gate/03-keys.ts",
+    "kind": "bots",
+    "name": "Djinn Gate - Keys",
+    "desc": "Djinn Gate saga: the twelve elemental keys, quests 7301-7312.",
+    "autoload": null,
+    "sha256": "9b3b1d98e1a0f31b47349bef42cea558447b3c574b20c1b1b382de2edfb68f08"
+  },
+  {
+    "path": "bots/story/doomvault/01-doom-vault-a.ts",
+    "kind": "bots",
+    "name": "Doom Vault (A)",
+    "desc": "The eighteen links of Doom Vault A \u2014 slot 126 rungs 1 to 18 \u2014 through the Grim Underdungeon to the King himself.",
+    "autoload": null,
+    "sha256": "797522e7bfe98b39d73bfc33ca9a23630ab817a0b19e961d12f483850c49a7de"
+  },
+  {
+    "path": "bots/story/doomvault/02-doom-vault-b.ts",
+    "kind": "bots",
+    "name": "Doom Vault (B)",
+    "desc": "The twenty-six links of Doom Vault B \u2014 slot 127 rungs 1 to 26 \u2014 the Grimmer Underdungeon crawl through to Undead Raxgore.",
+    "autoload": null,
+    "sha256": "7fd108bfbbd699a817cc52df63e0efe0ad08ccc9d7d0c8303afb76890b2931ce"
+  },
+  {
+    "path": "bots/story/doomwood/01-doomwood-story.ts",
+    "kind": "bots",
+    "name": "Doomwood - part one",
+    "desc": "The whole of Doomwood part one in one run: Forest, Chopping Maul, Necro Tower, Necro U, Temple of the Light and the Mad Scientist's Lab, quests 1064-1170.",
+    "autoload": null,
+    "sha256": "72f3003642111bf219f7f4524cf3eb5c6149d665591538a304baa2406e82693a"
+  },
+  {
+    "path": "bots/story/doomwood/02-doomwood-story.ts",
+    "kind": "bots",
+    "name": "Doomwood - part two",
+    "desc": "The whole of Doomwood part two in one run: the Necropolis Dungeon descent and the Necropolis Cavern, quests 2044-2077.",
+    "autoload": null,
+    "sha256": "84d851c1e1e7e5e582d2038646e4f8032fc055dfcb9379d2791a8c15c852e9ae"
+  },
+  {
+    "path": "bots/story/doomwood/03-doomwood-story.ts",
+    "kind": "bots",
+    "name": "Doomwood - part three",
+    "desc": "The whole of Doomwood part three in one run: Thornsgarde, Stonewood, the Tech Dungeon, Stonewood Deep and the Tech Fortress, quests 7589-7653.",
+    "autoload": null,
+    "sha256": "e59b7fe6754ddc5159ee8709047f8539b3c79bf8e10dfffe1d2ac0baef6b9ca6"
+  },
+  {
+    "path": "bots/story/dragon-of-yokai/01-yokai-pirate.ts",
+    "kind": "bots",
+    "name": "Yokai Pirate",
+    "desc": "Complete the Yokai Pirate chapter of the Dragons of Yokai saga.",
+    "autoload": null,
+    "sha256": "48162f529d448b50293e2243b81cbfb89917f106c8dcc0ae2951162a30773114"
+  },
+  {
+    "path": "bots/story/dragon-of-yokai/02-yokai-treasure.ts",
+    "kind": "bots",
+    "name": "Yokai Treasure",
+    "desc": "Complete the Yokai Treasure chapter of the Dragons of Yokai saga.",
+    "autoload": null,
+    "sha256": "b9e0f216ec21a034e0412544c5c441c09444bc985b13ad7abca32b85ca84aeec"
+  },
+  {
+    "path": "bots/story/dragon-of-yokai/03-haku-village.ts",
+    "kind": "bots",
+    "name": "Haku Village",
+    "desc": "Complete the Haku Village chapter of the Dragons of Yokai saga.",
+    "autoload": null,
+    "sha256": "12f2249af4dee9abae02597a8ef0d1ab543f4347d2c0d2ef5eed099f27a6a100"
+  },
+  {
+    "path": "bots/story/dragon-of-yokai/04-haku-war.ts",
+    "kind": "bots",
+    "name": "Haku War",
+    "desc": "Complete the Haku War chapter of the Dragons of Yokai saga.",
+    "autoload": null,
+    "sha256": "97203813f3e11672f83f704488d369d4cac512bf66f34f66f02cf542117c24ff"
+  },
+  {
+    "path": "bots/story/dragonfable-origins.ts",
+    "kind": "bots",
+    "name": "DragonFable Origins",
+    "desc": "Slot 269 end to end: firewar, northmountain, charredplains and drakonnan, up to Ultra Drakonnan.",
+    "autoload": null,
+    "sha256": "cf3c2faec7600bd0ad27a0f609cd81fd1cb8ff5a01f82b4a0aa8fe6189b697d1"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/01-eridani.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 01 Eridani",
+    "desc": "Complete the Eridani chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "04470e59f40a67e126b7fb98dfd9356a05bbad26bcfb877e4480f7b525521db9"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/02-astravia.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 02 Astravia",
+    "desc": "Complete the Astravia chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "6c36785fc26bd1a5ff3f3a19beebd0a402b2215aacbc41af0c0b627b7160bd54"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/03-astravia-castle.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 03 Astravia Castle",
+    "desc": "Complete the Astravia Castle chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "6bca0e33d824952c6a7da197272e09af4ed217239d01850b493e05f51b3e4161"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/04-astravia-judgement.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 04 Astravia Judgement",
+    "desc": "Complete the Astravia Judgement chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "6d037493a57194dcbe0c7989d2ef60cdd6b1ea4f29197c62110d03a9e8442568"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/05-eridani-past.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 05 Eridani Past",
+    "desc": "Complete the Eridani Past chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "d4cba7a8cd6371264f2b8f7a51f0bf1ddb2f5e70fcea544d1dd5f208da5c7ca4"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/06-astravia-past.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 06 Astravia Past",
+    "desc": "Complete the Astravia Past chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "aa8ac85f390286aa5a96f6eea21435cb5d8c4b543f9513bc00620645a9fc8a31"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/07-first-observatory.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 07 First Observatory",
+    "desc": "Complete the First Observatory chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "4c0fac646b31a51619602407ec4d7eed666d9397d64431ff985a405ee3e3c571"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/08-genesis-garden.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 08 Genesis Garden",
+    "desc": "Complete the Genesis Garden chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "71762401d5ecd72d7b8df385cf8d3edcb7612c35bd882242a97c4b2b76d29368"
+  },
+  {
+    "path": "bots/story/elegy-of-madness/09-the-world.ts",
+    "kind": "bots",
+    "name": "Elegy of Madness - 09 The World",
+    "desc": "Complete The World, the final chapter of the Elegy of Madness saga.",
+    "autoload": null,
+    "sha256": "d7b66e626940f6839e29d4a2aa059df3c30a06ef9a2054edd4fc16465f620be9"
+  },
+  {
+    "path": "bots/story/fire-island/01-embersea.ts",
+    "kind": "bots",
+    "name": "Embersea",
+    "desc": "The Embersea chapter of the Fire Island saga: Heat of Battle and Light the Flame, plus the member-only Kill It With Fire.",
+    "autoload": null,
+    "sha256": "90f1dd19ddebb439a12e00015fc5586b555123f9a58177e1972012fefed6752d"
+  },
+  {
+    "path": "bots/story/frostvale/01-ice-cave.ts",
+    "kind": "bots",
+    "name": "Frostvale - 01 Ice Cave",
+    "desc": "Chapter one: Blizzy, the toy factory, the Frostval book pages and the spirit that is abducted (155-164, 456-461).",
+    "autoload": null,
+    "sha256": "1487334cc425216868a24acb1ce83a9b1717be0f79109fe6f93ad7cfa45cc498"
+  },
+  {
+    "path": "bots/story/frostvale/02-snow-globe.ts",
+    "kind": "bots",
+    "name": "Frostvale - 02 Snow Globe",
+    "desc": "Chapter two: the globes and Garaja in snowglobe, then the traps, the frost lions and Lionfang in the golden ruins (906-913).",
+    "autoload": null,
+    "sha256": "23c4c6f0a8609174f36c664e7b2a8aac650ed8c53b05222d2abe14c1e5d3867e"
+  },
+  {
+    "path": "bots/story/frostvale/03-alpine.ts",
+    "kind": "bots",
+    "name": "Frostvale - 03 Alpine",
+    "desc": "Chapter three: the undead army in alpine, then the snow golems and Dead Morice in the ice volcano (1508-1513, 1516, 1519-1521).",
+    "autoload": null,
+    "sha256": "5ea2d7a14e48019fd2153bf9c8e81b34ed51b6919ad6de4fb2a1ed122237833e"
+  },
+  {
+    "path": "bots/story/frostvale/04-snowy-vale.ts",
+    "kind": "bots",
+    "name": "Frostvale - 04 Snowy Vale",
+    "desc": "Chapter four: the chronoton trail through Snowy Vale and the whole of FrostDeep, Kezeroth included (2522-2547).",
+    "autoload": null,
+    "sha256": "b1144d0794dfe75e1f7359f2db33ee3262c293424111aebd513a8626f97063cd"
+  },
+  {
+    "path": "bots/story/frostvale/05-icerise.ts",
+    "kind": "bots",
+    "name": "Frostvale - 05 Ice Rise",
+    "desc": "Chapter five: the torches and the throne in Ice Rise, the scattered pages, and Kezeroth at the top (2576-2582).",
+    "autoload": null,
+    "sha256": "ecb364bf0e438d9beb2f01f17248387a1eca54b714741d33c6950bceece7a488"
+  },
+  {
+    "path": "bots/story/frostvale/06-coldwind-valley.ts",
+    "kind": "bots",
+    "name": "Frostvale - 06 Cold Wind Valley",
+    "desc": "Chapter six: Blizzy's four neighbours, the mob armed out of a farm, the snowmen, the goblin garb and Arctusk (6122-6132).",
+    "autoload": null,
+    "sha256": "f0d7925f36d91544391730cd83fad2b6b7972620f9cb0c3802c5f000d3b6116c"
+  },
+  {
+    "path": "bots/story/frostvale/07-battlefield.ts",
+    "kind": "bots",
+    "name": "Frostvale - 07 Battlefield",
+    "desc": "Chapter seven: the six supply runs for the Frostval battle \u2014 slimes, fire imps, treeants, horcs, kappa and red birds (2570-2575).",
+    "autoload": null,
+    "sha256": "614fdf3d3b8f6d6c13eca947b99c5d9608333d86d6ecc4af545961bfa1acdac4"
+  },
+  {
+    "path": "bots/story/frostvale/08-darkwinter.ts",
+    "kind": "bots",
+    "name": "Frostvale - 08 Darkwinter",
+    "desc": "Chapter eight: the good half of the Darkwinter front \u2014 the blighted village, the legion, the barrier and Frostfang (3217-3260).",
+    "autoload": null,
+    "sha256": "69ec4beafc6869a3efab68dbb56fc451c7eb4f372509b46837d1599b9c09e929"
+  },
+  {
+    "path": "bots/story/frostvale/09-frozensoul.ts",
+    "kind": "bots",
+    "name": "Frostvale - 09 FrozenSoul",
+    "desc": "Chapter nine: three kills \u2014 the frozen minions, Jack Frost and the FrozenSoul Queen herself (7262-7264).",
+    "autoload": null,
+    "sha256": "796666d7b320552d46df69d0575f42aa4df296285f0f4c55907735ebf24eb5a0"
+  },
+  {
+    "path": "bots/story/frostvale/10-howardshill.ts",
+    "kind": "bots",
+    "name": "Frostvale - 10 Howardshill",
+    "desc": "Chapter ten: Blizzy's errand and Howard's grief up the hill \u2014 the wisps, the treeants, the biting cold and Howard's own sorrow (7843-7854).",
+    "autoload": null,
+    "sha256": "7625aea02a6c83681ab4d6ef3a23cd64b6e51192ea94a4a085183aab485dd878"
+  },
+  {
+    "path": "bots/story/frostvale/11-icerisepast.ts",
+    "kind": "bots",
+    "name": "Frostvale - 11 Ice Rise Past",
+    "desc": "Chapter eleven: the pass behind the rise \u2014 wolves, three bears\u2019 worth of parts, the den, the camp and the Drumlinster (3899-3904).",
+    "autoload": null,
+    "sha256": "c20ecc44834f0da5e71cc85d6df7a61b40acbb3d4825838fbaa1e0d7a50ca1ef"
+  },
+  {
+    "path": "bots/story/frostvale/12-winterhorror.ts",
+    "kind": "bots",
+    "name": "Frostvale - 12 Winter Horror",
+    "desc": "Chapter twelve: the gems off whatever is standing in the room, then Arthur and Elise and the rage that follows (7856-7859).",
+    "autoload": null,
+    "sha256": "e385851ff64e8d1d43291f41378a222336b39b392e7ec09192d813550df2543d"
+  },
+  {
+    "path": "bots/story/frostvale/13-cryostorm.ts",
+    "kind": "bots",
+    "name": "Frostvale - 13 Cryostorm",
+    "desc": "Chapter thirteen: the presents, the tree and the ice starstone in cryostorm, then the war medal and Ultra Karok in cryowar (4705-4716).",
+    "autoload": null,
+    "sha256": "363e0a1b10a25eeef686bcdde4baeb6b139c45864e536c9666fa7d59c887bc68"
+  },
+  {
+    "path": "bots/story/frostvale/14-icewindpass.ts",
+    "kind": "bots",
+    "name": "Frostvale - 14 Icewind Pass",
+    "desc": "Chapter fourteen: the tuning crystals, the cloak over Karok\u2019s trail and the frostspawn that hold it (5587-5596).",
+    "autoload": null,
+    "sha256": "f713f56cf761f262a176d811ec666653014c79071ec5e55aaa508c880cadae54"
+  },
+  {
+    "path": "bots/story/frostvale/15-icepike.ts",
+    "kind": "bots",
+    "name": "Frostvale - 15 Icepike",
+    "desc": "Chapter fifteen: the frostspawn medals and Soricomorpha in icewindwar, then the climb up Icepike to Kezeroth and Karok (5597-5617).",
+    "autoload": null,
+    "sha256": "9b9a6c6dec48316830e98d017f217545a1bbbfb74428e82a0119df1fc13a04be"
+  },
+  {
+    "path": "bots/story/frostvale/16-frostval-past-present-future.ts",
+    "kind": "bots",
+    "name": "Frostvale - 16 Frostval Past, Present and Future",
+    "desc": "Chapter sixteen: the four memories \u2014 past, next, present and future \u2014 and the cheer that closes them (6636-6651).",
+    "autoload": null,
+    "sha256": "9541e055fc7a9141990f0e0d7e5620d1d775c45ae53780f29c125cae62039d40"
+  },
+  {
+    "path": "bots/story/frostvale/17-snowview.ts",
+    "kind": "bots",
+    "name": "Frostvale - 17 Snowview",
+    "desc": "Chapter seventeen: the owls, the foxes and the tundra steeds of Snowview, and the thing that falls out of the sky at the end (9006-9015).",
+    "autoload": null,
+    "sha256": "5a3627bdb322afd0124bb7adfd96222a61b63cbc84ce2ab3b70e548d89f24d54"
+  },
+  {
+    "path": "bots/story/frostvale/18-snowview-race.ts",
+    "kind": "bots",
+    "name": "Frostvale - 18 Snowview Race",
+    "desc": "Chapter eighteen: the mountain, the mirage and the racers, from the juvenile vaderix to the aurora one (9017-9026).",
+    "autoload": null,
+    "sha256": "e8487e36f32cf23a797bf3689a4fc05675e5f5d92a8da56d584175a48322837b"
+  },
+  {
+    "path": "bots/story/frostvale/19-deerhunt.ts",
+    "kind": "bots",
+    "name": "Frostvale - 19 Deer Hunt",
+    "desc": "Chapter nineteen: the thing in the forest that is not a deer, and the Zweinichthirsch behind it (8423-8432).",
+    "autoload": null,
+    "sha256": "c3cd73733e8c1a68d65f12a177b4ab2b7ab2ed2ca19a982271711e9642020aaf"
+  },
+  {
+    "path": "bots/story/frostvale/20-bowjangles.ts",
+    "kind": "bots",
+    "name": "Frostvale - 20 BowJangles",
+    "desc": "Chapter twenty: ten bounties across ten maps \u2014 Scarletta, Ultra Vordred, the Misery Eel, Dakka, the Lich of the Stone, the three fiends, the dead judges, Princess Angler, Naga Baas and Chaos Lord Lionfang (7819-7828).",
+    "autoload": null,
+    "sha256": "3109e8f4b8f5f59acc41f06c36fabc3f635551325d1a2188810a90cd1573169f"
+  },
+  {
+    "path": "bots/story/frostvale/21-glacetomb.ts",
+    "kind": "bots",
+    "name": "Frostvale - 21 Glace Tomb",
+    "desc": "Chapter twenty-one: the PTA meeting under the ice, Auberon\u2019s samples, the draugr and Kriomein (9497-9506).",
+    "autoload": null,
+    "sha256": "b419f59d3632a4d76af85c2afae230a76c8dc03b425711eee2f4fb79a940b9ef"
+  },
+  {
+    "path": "bots/story/frostvale/22-fimbultomb.ts",
+    "kind": "bots",
+    "name": "Frostvale - 22 Fimbul Tomb",
+    "desc": "Chapter twenty-two: deeper into the tomb \u2014 the draugr, the sullied Auberon, the ettin golems, Daselm, Peter and the Fimbulventr Witch (9509-9518).",
+    "autoload": null,
+    "sha256": "2754767e77597cdd3f13306288a4761f4a5f06505b38e5da706fa92fb76f4999"
+  },
+  {
+    "path": "bots/story/frostvale/23-mount-otzi.ts",
+    "kind": "bots",
+    "name": "Frostvale - 23 Mount Otzi",
+    "desc": "Chapter twenty-three: the lanterns, the stitched stag, the gauden hounds and the sluagh up Mount Otzi to Mellori (8434-8444).",
+    "autoload": null,
+    "sha256": "15755c6ef8d9901c78c63610ddf238ca5b3953d4dbca6e8f9145561f091584d9"
+  },
+  {
+    "path": "bots/story/frostvale/24-otziwar.ts",
+    "kind": "bots",
+    "name": "Frostvale - 24 Otzi War",
+    "desc": "Chapter twenty-four: the war itself \u2014 the medals, the archaeology, the remains, the crows and Huntress Valais (8446-8451).",
+    "autoload": null,
+    "sha256": "0bc97dd7b6b28d039b92a981efbfe0a53560ff42b17ade9b6d862847a8a35ebc"
+  },
+  {
+    "path": "bots/story/frostvale/25-holiday-hotel.ts",
+    "kind": "bots",
+    "name": "Frostvale - 25 Holiday Hotel",
+    "desc": "Chapter twenty-five: the hotel that is a body \u2014 the acid, the guest rooms, the cold recollections and the memory leech (9993-10003).",
+    "autoload": null,
+    "sha256": "7c94d843d3e6005afa22258800e511bcf89206651f11f651a595413a0b9f16d0"
+  },
+  {
+    "path": "bots/story/frostvale/26-holiday-horror.ts",
+    "kind": "bots",
+    "name": "Frostvale - 26 Holiday Horror",
+    "desc": "Chapter twenty-six: the simulacra of the guests, the acid and the shards, Yaga and the mockingbird at the top of the hotel (10005-10014).",
+    "autoload": null,
+    "sha256": "155e18cf84df5fac93e4e85c4e75283a9dc016e6365aa34ef6b86f05da170357"
+  },
+  {
+    "path": "bots/story/frostvale/27-frostval-gala.ts",
+    "kind": "bots",
+    "name": "Frostvale - 27 Frostval Gala",
+    "desc": "Chapter twenty-seven: the gala \u2014 the ornaments, the crests, the poachers\u2019 trophies, the unsung knights and the queen (10514-10523).",
+    "autoload": null,
+    "sha256": "50112da1bd223f31d76e46730e5ae7d250f2b99a749a085994f3aa02e0bd80a5"
+  },
+  {
+    "path": "bots/story/frostvale/28-unsung-necropolis.ts",
+    "kind": "bots",
+    "name": "Frostvale - 28 Unsung Necropolis",
+    "desc": "Chapter twenty-eight: the last chapter \u2014 the fragments, the dragonlings, the two dracoliches and The Unsung (10526-10535).",
+    "autoload": null,
+    "sha256": "d7a5673efc1589223a29220faea6ede02eaf9944252d978e3d892aa4f85a3da0"
+  },
+  {
+    "path": "bots/story/glacera/01-frozen-tower.ts",
+    "kind": "bots",
+    "name": "Glacera - Frozen Tower",
+    "desc": "Complete the Frozen Tower chapter of the Glacera saga: the ten Starstones, the refugees and the FrostSpawn at the gate (3907-3937).",
+    "autoload": null,
+    "sha256": "66fb1d27649fd006c885dbf890414328e583bee1b46db6fca2069ba4c7186ded"
+  },
+  {
+    "path": "bots/story/glacera/02-frozen-ruins.ts",
+    "kind": "bots",
+    "name": "Glacera - Frozen Ruins",
+    "desc": "Complete the Frozen Ruins chapter of the Glacera saga: the Fangbeasts, the Reapers and the lock on the gate (3941-3946).",
+    "autoload": null,
+    "sha256": "cce204dd05a42236e5526681f953097ea12fe271760f602a439d21fd44b8901b"
+  },
+  {
+    "path": "bots/story/glacera/03-glacera.ts",
+    "kind": "bots",
+    "name": "Glacera - the town",
+    "desc": "Complete the Glacera town chapter of the saga: the landing, the fortress key, the boulders and the Scythe of Vengeance (3947-3950).",
+    "autoload": null,
+    "sha256": "aa13491b4855db11e36835b63dea13a7665c7cc4f34f85f54ec66758217b1b97"
+  },
+  {
+    "path": "bots/story/glacera/04-northstar.ts",
+    "kind": "bots",
+    "name": "Glacera - Northstar",
+    "desc": "Complete the Northstar chapter of the Glacera saga: the Frozen Ruins encore, Syrrus' spirit and Karok the Fallen (3951-3971).",
+    "autoload": null,
+    "sha256": "aa254b64498a44bf9935e471d46078ff638215d00db85969a263d95e690eac38"
+  },
+  {
+    "path": "bots/story/glacera/05-icewind-pass.ts",
+    "kind": "bots",
+    "name": "Glacera - Icewind Pass",
+    "desc": "Complete the Icewind Pass chapter of the Glacera saga: the pass to Karok and the four Icewind War medal quests (5587-5601).",
+    "autoload": null,
+    "sha256": "7b6b509fe34b6198e5505f2f89add035ae29a9ae413b97e1920d40390b3edf37"
+  },
+  {
+    "path": "bots/story/glacera/06-ice-dungeon.ts",
+    "kind": "bots",
+    "name": "Glacera - Ice Dungeon",
+    "desc": "Complete the Ice Dungeon chapter of the Glacera saga: the three trials, the ingredient runs and Icing on the Cake (7832-7841).",
+    "autoload": null,
+    "sha256": "3bc8c2d116188a1c97bc2ed143083aaea3609170b6e65870c70b621f5cd09f88"
+  },
+  {
+    "path": "bots/story/legion/seraphic-war.ts",
+    "kind": "bots",
+    "name": "Seraphic War",
+    "desc": "The eight World's Soul quests of the Seraphic War, which unlock Dark Token farming and the Legion Fealty 3 turn-in.",
+    "autoload": null,
+    "sha256": "949af27c6b007fcc1967e02af8f45145bceaa78f65e4d4dcfad68abbf4c6a998"
+  },
+  {
+    "path": "bots/story/lynaria/01-bocklin-grove.ts",
+    "kind": "bots",
+    "name": "Bocklin Grove",
+    "desc": "Complete the Bocklin Grove chapter of the Lynaria saga.",
+    "autoload": null,
+    "sha256": "7a12967d4c3336d42732a2d58722926f4b1e389ca2d38f9c3613590bfaf961c2"
+  },
+  {
+    "path": "bots/story/lynaria/02-bocklin-castle.ts",
+    "kind": "bots",
+    "name": "Bocklin Castle",
+    "desc": "Complete the Bocklin Castle chapter of the Lynaria saga.",
+    "autoload": null,
+    "sha256": "8f8e9d88cfd1263b3397072afad969cb9822e11d436c917ccf813088f1cc5351"
+  },
+  {
+    "path": "bots/story/lynaria/03-bocklin-sanctum.ts",
+    "kind": "bots",
+    "name": "Bocklin Sanctum",
+    "desc": "Complete the Bocklin Sanctum chapter of the Lynaria saga.",
+    "autoload": null,
+    "sha256": "4f49208e88569a5f00389ee1a8e0fe0a80431344b12f1a79ff506c50d3e1616d"
+  },
+  {
+    "path": "bots/story/nation/abyssal-contract.ts",
+    "kind": "bots",
+    "name": "Abyssal Contract",
+    "desc": "The two links that open tercessuinotlim's own quests: Beyond the Portal's Death's Head in citadel, then Contract With the Abyss.",
+    "autoload": null,
+    "sha256": "c468c1af3d137a4a7f648f7789e4305a0b8a02803407df45b115c94119ef6fb4"
+  },
+  {
+    "path": "bots/story/nation/citadel-ruins.ts",
+    "kind": "bots",
+    "name": "Citadel Ruins",
+    "desc": "Slot 15 end to end: Murry's eight quests in citadel and Polish's eleven in citadelruins, up to Mage's Gratitude.",
+    "autoload": null,
+    "sha256": "018e49a3f4ded235caa4f4b8373bcdda47b68ee1cef24a6fd26db7e064ae3c53"
+  },
+  {
+    "path": "bots/story/nation/fiend-shard-3.ts",
+    "kind": "bots",
+    "name": "Fiend Shard 3 - Evolve the Fiend Shard",
+    "desc": "Finishes quest 9557 in one run: the Void Soul, Blood Ranger, Envenomed Edge, ArchFiend Enchanted Orbs and the sixty Essence of Nulgath.",
+    "autoload": null,
+    "sha256": "678c4905cfca7b759eb617d7c3bc41c7e4fe927bd37db4f805d9643dc085bc89"
+  },
+  {
+    "path": "bots/story/nation/fiend-shard-4.ts",
+    "kind": "bots",
+    "name": "Fiend Shard 4 - The Fiend Shard's Demand",
+    "desc": "Finishes quest 9558 in one run: the Dilligas Crypt tiers into the Ancient Shogun Armor, the Wrath of Nulgath off its own shop, the Void Avenger Scythe with its 150 void auras, and then the two fronts the library already has bots for.",
+    "autoload": null,
+    "sha256": "4305fde1100c90b2a134ffee5a87f1fba16a962c0823ef68986c67f1893074d0"
+  },
+  {
+    "path": "bots/story/nation/fiend-shard.ts",
+    "kind": "bots",
+    "name": "Fiend Shard",
+    "desc": "Walk the Fiend Shard chain (9555 through 9559) that opens the Prime Fiend Shard's own shop: farms Essence of Nulgath here and stops naming the merge and resource fronts each link still needs.",
+    "autoload": null,
+    "sha256": "e1fe44c0bee59c7f9be6d04d027d178ebf965011334b2f20e797b5f1d9424188"
+  },
+  {
+    "path": "bots/story/nation/tercessuinotlim.ts",
+    "kind": "bots",
+    "name": "Tercessuinotlim",
+    "desc": "Walk the Tercessuinotlim chain from Jadzia's Starting off Small through The Wanderer's Words, which opens the Dark Makai and the rest of the map's quests.",
+    "autoload": null,
+    "sha256": "0e121f14f3111d98c87e3245414f7b22adf829227daff3d6cf585da57bfc7032"
+  },
+  {
+    "path": "bots/story/nulgath/01-temple-siege.ts",
+    "kind": "bots",
+    "name": "Temple Siege",
+    "desc": "Complete the Temple Siege chapter of Nulgath's birthday event.",
+    "autoload": null,
+    "sha256": "b397b7715a5ed4b2e7c03865b2b7ebd60522bcb734aed8d8b774eb6c1d58f09d"
+  },
+  {
+    "path": "bots/story/nulgath/02-temple-delve.ts",
+    "kind": "bots",
+    "name": "Temple Delve",
+    "desc": "Complete the Temple Delve chapter of Nulgath's birthday event.",
+    "autoload": null,
+    "sha256": "a2edcc13f62057f1ccb3e42fbc753b442e413509b616a550b89f9ab15be1c785"
+  },
+  {
+    "path": "bots/story/nulgath/03-siege-fortress.ts",
+    "kind": "bots",
+    "name": "Siege Fortress",
+    "desc": "Complete the Siege Fortress chapter of Nulgath's birthday event.",
+    "autoload": null,
+    "sha256": "08a48a664e65ec8d93d3abe95134fa249310f3439eb3b811d3e47887d2d03bec"
+  },
+  {
+    "path": "bots/story/queen-of-monsters/01-celestial-realms.ts",
+    "kind": "bots",
+    "name": "Celestial Realm",
+    "desc": "Complete A Theft of Light, the opening chapter of the Queen of Monsters saga: rungs 1 to 29 of slot 11.",
+    "autoload": null,
+    "sha256": "100e7e044426c89fcbcabbf047f2ec5e3a9d85c591e3993dccaba2fcc837b90b"
+  },
+  {
+    "path": "bots/story/queen-of-monsters/02-infernal-arena.ts",
+    "kind": "bots",
+    "name": "Infernal Arena",
+    "desc": "Walk the Infernal Arena chain through Na'al, which unlocks the arena's merge shop; Deadly Duo is fought as ArchPaladin and the chain comes back as SwordMaster, or as the run's own class when either is not owned.",
+    "autoload": null,
+    "sha256": "1e9e4a7221df18210beea1fed63ce01b38f99c15cd8ba9e65f3b140570f25d35"
+  },
+  {
+    "path": "bots/story/queen-of-monsters/03-celestial-arena.ts",
+    "kind": "bots",
+    "name": "Celestial Arena",
+    "desc": "Walk the Celestial Arena chain through its arena B, C and D floors to Aranx, which unlocks the Celestial Challenger and Celestial Champion merge shops.",
+    "autoload": null,
+    "sha256": "a8610022600dddc21778ddd0249ce4e337ba3d4882e336cb8498e56091550869"
+  },
+  {
+    "path": "bots/story/shadowfalls-rise.ts",
+    "kind": "bots",
+    "name": "Shadowfall's Rise",
+    "desc": "Complete the Shadowfall's Rise chapter, from Noxus Tower to Luma Fortress.",
+    "autoload": null,
+    "sha256": "bfd544ecccb489f08e64ebaecc6019dd3ff8d673204f111625c4d34f05ebb46c"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/01-dualplane.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Dualplane",
+    "desc": "Complete the Dualplane chapter that opens the Shadows of Chaos saga.",
+    "autoload": null,
+    "sha256": "0b4ada60ec9565ebfd69a9f07cd5537a554e0dac7a80a727f324eb546f9cb05f"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/02-chaos-amulet.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Chaos Amulet",
+    "desc": "Complete the Chaos Amulet chapter: the Shadow Medals and Goldun.",
+    "autoload": null,
+    "sha256": "3b832a33bb4f8ff3f058c3b8e534404afae51192f3e4daf7bfd118d190b4e08a"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/03-laguna-beach.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Laguna Beach",
+    "desc": "Complete the Laguna Beach chapter, up to the Chaos-ShadowFlame sample.",
+    "autoload": null,
+    "sha256": "461e4ff5dc06cd4c883c1018ba323e09ffd2f8d98907dec440710a87ef8a4578"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/04-laguna.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Laguna",
+    "desc": "Complete the Laguna chapter: the ship, Captain Laguna and the Chaos Amulet.",
+    "autoload": null,
+    "sha256": "0a05902d9c0ccdc43136a43feba67851d50eeecdbe66802780ad456da516d993"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/05-shadowoff.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Shadowoff",
+    "desc": "Complete the Shadowoff chapter, where the Shadowflame invasion lands.",
+    "autoload": null,
+    "sha256": "5728a8c7b0553ecadd1a7abd72e7e29f990b80cc90eaa6e6757e5315f5d2f4eb"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/06-brightshadow.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Brightshadow",
+    "desc": "Complete the Brightshadow chapter, up to Mirror Gravelyn.",
+    "autoload": null,
+    "sha256": "9ed1cb3d61b009d28360fda0c59da8a85e999ea24ebd98996d6731f10f64066e"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/07-brightchaos.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Brightchaos",
+    "desc": "Complete the Brightchaos chapter, up to the unending blight.",
+    "autoload": null,
+    "sha256": "feaf7983717b0d83a4e971bb68d82bdffece281003978e2a245909c9edb25a47"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/08-brightforest.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Brightforest",
+    "desc": "Complete the Brightforest chapter: the oils and the incense.",
+    "autoload": null,
+    "sha256": "f9b982510f72b0621db911a12583936c91f65f414b4640a191161cd11ab69c50"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/09-brightforest-past.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Brightforest Past",
+    "desc": "Complete the Brightforest Past chapter, up to Iadoa.",
+    "autoload": null,
+    "sha256": "9de1ecc9a648c546cd81c7a2bc958ba5b114e0fa75cca4d9986dc836eae5f28d"
+  },
+  {
+    "path": "bots/story/shadows-of-chaos/10-brightforest-extra.ts",
+    "kind": "bots",
+    "name": "Shadows of Chaos - Brightforest Extra",
+    "desc": "Complete the ShadowFlame Dragon and the scrap the merge farms.",
+    "autoload": null,
+    "sha256": "b68aaf85b62fa91588203aedfa690015d797d777beed0c6da9cdddbaef8c6fe2"
+  },
+  {
+    "path": "bots/story/shadows-of-war/01-shadow-war.ts",
+    "kind": "bots",
+    "name": "Shadow War",
+    "desc": "Complete Shadow War, the opening chapter of the Shadows of War saga: seven quests from the village defence to Malgor.",
+    "autoload": null,
+    "sha256": "aedc80757b5bfc7656b679f4486aaecd4ea1c4fe24438222a36e9830dc542007"
+  },
+  {
+    "path": "bots/story/shadows-of-war/02-shadowlord-keep.ts",
+    "kind": "bots",
+    "name": "Shadowlord Keep",
+    "desc": "Complete Shadowlord Keep, the second chapter of the Shadows of War saga: nine quests through the keep and out the portal.",
+    "autoload": null,
+    "sha256": "e9e5aea57cd6fed4748cc903df695c89c0e509c1884de6374ddf23ebf1b35621"
+  },
+  {
+    "path": "bots/story/shadows-of-war/03-timestream.ts",
+    "kind": "bots",
+    "name": "Timestream",
+    "desc": "Complete Timestream, the third chapter of the Shadows of War saga: nine spacetime energies, the rift, and ShadowKnight Gar.",
+    "autoload": null,
+    "sha256": "b1c96141d19350b7fb360011cefcb99992a51edfe863ff7f3c67214892bf04ef"
+  },
+  {
+    "path": "bots/story/shadows-of-war/04-granite-cove.ts",
+    "kind": "bots",
+    "name": "Granite Cove",
+    "desc": "Complete Granite Cove, the fourth chapter of the Shadows of War saga: the disguise, the scavenger hunt and Pirate Queen Teja.",
+    "autoload": null,
+    "sha256": "8683e4177736a2dddc55ea067ff3e2746e7df0e48127a55bac23ed816209241a"
+  },
+  {
+    "path": "bots/story/shadows-of-war/05-blacksea-keep.ts",
+    "kind": "bots",
+    "name": "Blacksea Keep",
+    "desc": "Complete Blacksea Keep, the fifth chapter of the Shadows of War saga: keys, chests, the spell and First Mate Bloodbone.",
+    "autoload": null,
+    "sha256": "188bdd328c4872eabd1f8939c6980f2ab2ac8b2eec8096789ad5eef4282dc013"
+  },
+  {
+    "path": "bots/story/shadows-of-war/06-junkhoard.ts",
+    "kind": "bots",
+    "name": "Junkhoard",
+    "desc": "Complete Junkhoard, the sixth chapter of the Shadows of War saga: magpies, junk golems, the forge and Magpie Junk Heap.",
+    "autoload": null,
+    "sha256": "b501f1e30c1ecdfcf57f89ce370f390f149547584e5390bb5376a6d708e13d4a"
+  },
+  {
+    "path": "bots/story/shadows-of-war/07-junkheap.ts",
+    "kind": "bots",
+    "name": "Junkheap",
+    "desc": "Complete Junkheap, the seventh chapter of the Shadows of War saga: the rifts, Niknak's rescue, the wounded and the portal home.",
+    "autoload": null,
+    "sha256": "d92064c8bc44f8d2d7d687754423adf0b8307ceed387009ccc83377118eb6b10"
+  },
+  {
+    "path": "bots/story/shadows-of-war/08-dark-ally.ts",
+    "kind": "bots",
+    "name": "Shadows of War - 08 DarkAlly",
+    "desc": "Walk the DarkAlly chapter of the Shadows of War saga through the Underfiend, which opens darkally's own quests and Yami's Dark Wisps.",
+    "autoload": null,
+    "sha256": "55e6189db2f725f1d749134716b78d9f0c1d25800f784105bdfc966d83f295ca"
+  },
+  {
+    "path": "bots/story/shadows-of-war/09-inner-shadows.ts",
+    "kind": "bots",
+    "name": "Shadows of War - 09 InnerShadows",
+    "desc": "Walk the InnerShadows chapter of the Shadows of War saga through Krahen, the chain the Tyndarius front sits on top of.",
+    "autoload": null,
+    "sha256": "be20faf0136f5a91020d0e2619eb280d98c7a01716f218805b9d2781af03604f"
+  },
+  {
+    "path": "bots/story/shadows-of-war/10-fireplane.ts",
+    "kind": "bots",
+    "name": "Shadows of War - 10 Fireplane",
+    "desc": "Walk the fireplanewar and shadowfireplane chapters of the Shadows of War saga up to Elius, the first half of the Tyndarius front.",
+    "autoload": null,
+    "sha256": "16fdeed7b851fcc8b647acd39d1f8fd88473ae0dedfbed81b4ea3367ff58025c"
+  },
+  {
+    "path": "bots/story/shadows-of-war/11-fire-invasion.ts",
+    "kind": "bots",
+    "name": "Shadows of War - 11 FireInvasion",
+    "desc": "Walk the fireinvasion chapter of the Shadows of War saga from Elementary Defense to Fire Fighting, the middle of the Tyndarius front.",
+    "autoload": null,
+    "sha256": "8ed20c05b4d309880b269c761a0dc9bf06622cc9877faa8d4970537c25331d42"
+  },
+  {
+    "path": "bots/story/shadows-of-war/12-tyndarius.ts",
+    "kind": "bots",
+    "name": "Shadows of War - 12 Tyndarius",
+    "desc": "Walk the wartraining and fireavatar chapters of the Shadows of War saga through Avatar Tyndarius, the bot that opens the fireavatar shop and the Tyndarius insignia.",
+    "autoload": null,
+    "sha256": "27d8224ec0ab74f12465a8145c21a3a9940381050c9291c5734596ff28d9076a"
+  },
+  {
+    "path": "bots/story/summer/01-terrarium.ts",
+    "kind": "bots",
+    "name": "Summer 2015 - Terrarium",
+    "desc": "The Terrarium half of the Collector saga: slot 54 rungs 1-10, from the desktop globe to the catapult climb, all in the one map.",
+    "autoload": null,
+    "sha256": "6fa15e8f01fddbf1b2338c39550ff148ed39e4939c14980929835e4995a1e235"
+  },
+  {
+    "path": "bots/story/summer/02-prehistoric-and-future.ts",
+    "kind": "bots",
+    "name": "Summer 2015 - Prehistoric and Future",
+    "desc": "The second half of the Collector saga: slot 54 rungs 11-20, the dinosaurs in prehistoric and the aliens and the Collector in future.",
+    "autoload": null,
+    "sha256": "0c9f7fc2b89b7c70aa8b6fbca29fc479c6a5cd0f468613e62cea0e7f1caf9ad5"
+  },
+  {
+    "path": "bots/story/thirdspell.ts",
+    "kind": "bots",
+    "name": "ThirdSpell",
+    "desc": "Walk the ThirdSpell chain from Breakfast With... Brains? through Mother Knows The Sun for the Heart of the Sun. The two links after it are not walked: they spend the heart again.",
+    "autoload": null,
+    "sha256": "a74c11445713d1a233806a68257286fdd7887e7aef58bedf9c1e74130447852c"
+  },
+  {
+    "path": "bots/story/throne-of-darkness/02-shatterglass-maze.ts",
+    "kind": "bots",
+    "name": "Throne of Darkness - ShatterGlass Maze",
+    "desc": "Scarletta's maze half: slot 211 rungs 1-16 in hedgemaze, the reflections, the goblins and the minotaur.",
+    "autoload": null,
+    "sha256": "247a51fe6174878faaff3500ea25408ff03850b3bf461c73ccef0c290d0449d1"
+  },
+  {
+    "path": "bots/story/throne-of-darkness/03-tower-of-mirrors.ts",
+    "kind": "bots",
+    "name": "Throne of Darkness - Tower of Mirrors",
+    "desc": "Scarletta's tower half: slot 211 rungs 17-35 in towerofmirrors, the mirrors, the runway and the Groglurk that drops the Blood Sorceress.",
+    "autoload": null,
+    "sha256": "b433525a0683e606b6e4f3bc481518b9776e0e1847ca3f18eeaf5005a9a1e484"
+  },
+  {
+    "path": "bots/story/throne-of-darkness/castle-of-bones.ts",
+    "kind": "bots",
+    "name": "Castle of Bones",
+    "desc": "Complete the Castle of Bones chapter of the Throne of Darkness saga.",
+    "autoload": null,
+    "sha256": "4d296d79f0ad926fdcf60528df5d662ce77282c920ff295a71e269980b3d9c7a"
+  },
+  {
+    "path": "bots/story/throne-of-darkness/fourth-dimensional-pyramid.ts",
+    "kind": "bots",
+    "name": "Throne of Darkness - Fourth Dimensional Pyramid",
+    "desc": "Sekt's chain (slot 206, 5189-5212) in fourdpyramid: the levers, the mummies, the sphynx gems and Sekt himself.",
+    "autoload": null,
+    "sha256": "b79bee4d015ea0ee8a1a8fda2534a2e1a4126a169b6062368685494e7be00892"
+  },
+  {
+    "path": "bots/story/tower-of-doom.ts",
+    "kind": "bots",
+    "name": "Tower of Doom",
+    "desc": "Climb the ten floors of the Tower of Doom story, one boss per floor.",
+    "autoload": null,
+    "sha256": "d9caf132e75b3b3e14ff0cdfd8fe7130fa76bee7f40bf1a13defd024e6b5107d"
+  },
+  {
+    "path": "bots/story/xans-lair.ts",
+    "kind": "bots",
+    "name": "Xan's Lair",
+    "desc": "Complete the Xan's Lair saga: the volcano, Xan Town and the Shurpu cave, through Face Xan.",
+    "autoload": null,
+    "sha256": "722e918b6e273a9a1e329f59c54f9a488fac8015ab960d2e9668869b83caec70"
+  },
+  {
+    "path": "bots/test.ts",
+    "kind": "bots",
+    "name": "Soak test",
+    "desc": "Run the boss-blocker and multi-requirement quest legs of the live soak.",
+    "autoload": null,
+    "sha256": "6467128d734eb89acebc9ed28fcff94f8d856624ffaf54714e816d8b76733ec7"
+  },
+  {
+    "path": "classes/abyssal-angel/abyssal-angel-shadow.ts",
+    "kind": "classes",
+    "name": "Abyssal Angel's Shadow farm",
+    "desc": "Alacrity and Vice Bolt splash the pack, Shroud mitigation on cooldown, Judgement heal. No Flight: Vantage would single-target the kit.",
+    "autoload": "Abyssal Angel's Shadow",
+    "sha256": "3463491223792622d8633cfeeea3bc19c4c4263fbd3c53281ad920dd729c2ac3"
+  },
+  {
+    "path": "classes/abyssal-angel/abyssal-angel.ts",
+    "kind": "classes",
+    "name": "Abyssal Angel farm",
+    "desc": "Alacrity and Vice Bolt splash the pack, Shroud mitigation on cooldown, Judgement heal. No Flight: Vantage would single-target the kit.",
+    "autoload": "Abyssal Angel",
+    "sha256": "bdafcb434dcaca2d3d945e1789934f952e8316c7117accb8ef763978363ccb21"
+  },
+  {
+    "path": "classes/alpha-doommega/alpha-doommega.ts",
+    "kind": "classes",
+    "name": "Alpha DOOMmega solo",
+    "desc": "Medic heal upkeep, Maul stun on cooldown, Bunker Buster execute, Double Strike shred spam.",
+    "autoload": "Alpha DOOMmega",
+    "sha256": "a4c482fa5345b7a45906b36d83d9671b63ba8643765b1fb8c56ddd0d4306daf9"
+  },
+  {
+    "path": "classes/archfiend/farm.ts",
+    "kind": "classes",
+    "name": "ArchFiend farm",
+    "desc": "Consumed by the Abyss and the two 26s buttons on their clocks, Fiendish Strike to eight marks, Mark of Death filling every gap.",
+    "autoload": "ArchFiend",
+    "sha256": "5fa5e487c979b5d563cf24f37acbdf95d64c4925149aa27b7391357ad64d56bf"
+  },
+  {
+    "path": "classes/archpaladin/archpaladin.ts",
+    "kind": "classes",
+    "name": "ArchPaladin solo support",
+    "desc": "Seal-to-Eden combo rotation: Hymn upkeep and heals, Commandment shred stacks, Eden inside the fading seal.",
+    "autoload": "ArchPaladin",
+    "sha256": "5869c91ec4d8e30b26b7ea901da87d031a26ebb8a2b77c526f3cecaf603c23bf"
+  },
+  {
+    "path": "classes/blaze-binder/blaze-binder.ts",
+    "kind": "classes",
+    "name": "Blaze Binder farm",
+    "desc": "Three-target burn lane: Fire in Your Skin on its 14s buff, Dark Fire and Choking Shadow Smoke kept burning, Combustion Blaze the guaranteed-crit filler.",
+    "autoload": "Blaze Binder",
+    "sha256": "bdb307e036d1ec9d017dc31552c8917efbbaf6475164cd355e08dee3a9fc5cee"
+  },
+  {
+    "path": "classes/blood-sorceress/farm.ts",
+    "kind": "classes",
+    "name": "Blood Sorceress farm",
+    "desc": "Arcane Pact up, Enmity on cooldown, three-target arrows in between, and never a blood cost the pool cannot pay.",
+    "autoload": "Blood Sorceress",
+    "sha256": "6c628d67e6e720a172ec73a17707d6d937e3d969319a87ef45dd41f9c0ec61e9"
+  },
+  {
+    "path": "classes/chaos-avenger/solo.ts",
+    "kind": "classes",
+    "name": "Chaos Avenger solo",
+    "desc": "The 2-1-3-2-4-1-5-1 combo: Siphon, Greatsword, Flux, Siphon, Bulwark, Greatsword, Fury Unleashed, Greatsword, on repeat.",
+    "autoload": "Chaos Avenger",
+    "sha256": "da3fc06537f6e6e436f33bfeb08dcefe46493f7e28950614d220e895245ebd9e"
+  },
+  {
+    "path": "classes/chaos-slayer/berserker.ts",
+    "kind": "classes",
+    "name": "Chaos Slayer Berserker",
+    "desc": "Farm Chaos Slayer: Chaos Blade (the class's own auto, three targets) between Enigma and Pandemonium, Surge as the heal, Chaorruption only on a lone boss.",
+    "autoload": "Chaos Slayer Berserker",
+    "sha256": "6ce76b844aac5b18f6be2302230322a0a0b8adce7c049880bbb7f41a0abac111"
+  },
+  {
+    "path": "classes/chaos-slayer/cleric.ts",
+    "kind": "classes",
+    "name": "Chaos Slayer Cleric",
+    "desc": "Farm Chaos Slayer: Chaos Blade (the class's own auto, three targets) between Enigma and Pandemonium, Surge as the heal, Chaorruption only on a lone boss.",
+    "autoload": "Chaos Slayer Cleric",
+    "sha256": "a72c4204c65163dcff588b4fa2c78dbcede4057554afdd0552d998d17681e879"
+  },
+  {
+    "path": "classes/chaos-slayer/mystic.ts",
+    "kind": "classes",
+    "name": "Chaos Slayer Mystic",
+    "desc": "Farm Chaos Slayer: Chaos Blade (the class's own auto, three targets) between Enigma and Pandemonium, Surge as the heal, Chaorruption only on a lone boss.",
+    "autoload": "Chaos Slayer Mystic",
+    "sha256": "b0bbcd5665ceeb2494a86f7a84d35a0d3fffeb81d43c7e6c832bac70bd973e07"
+  },
+  {
+    "path": "classes/chaos-slayer/thief.ts",
+    "kind": "classes",
+    "name": "Chaos Slayer Thief",
+    "desc": "Farm Chaos Slayer: Chaos Blade (the class's own auto, three targets) between Enigma and Pandemonium, Surge as the heal, Chaorruption only on a lone boss.",
+    "autoload": "Chaos Slayer Thief",
+    "sha256": "bd526e7be5804486c451edd98666486524bbabd88d6be1386b17ea1ef0c146c1"
+  },
+  {
+    "path": "classes/chrono-shadowhunter/dps.ts",
+    "kind": "classes",
+    "name": "Chrono ShadowHunter DPS",
+    "desc": "The 3-4-3-4-3-4-5-2 chain \u2014 six alternating rounds into Silver Bullet, then Reload, with Fire! whenever the bar is spent.",
+    "autoload": "Chrono ShadowHunter",
+    "sha256": "429cee1016559fc9d55905ef1e139efd6ba455d765b789a1b34e33ff59fff457"
+  },
+  {
+    "path": "classes/chrono-shadowhunter/evade.ts",
+    "kind": "classes",
+    "name": "Chrono ShadowHunter Evade",
+    "desc": "Tracer Rounds and FMJ Rounds alternating, Reload at three rifts, six more shots into Silver Bullet \u2014 the nine-shot nuke with the dodge buff kept up.",
+    "autoload": null,
+    "sha256": "506c811b2132f707ef9aac9f1329f0d7ba2b4bd4c5830705c3632c67940991fe"
+  },
+  {
+    "path": "classes/chrono-shadowslayer/dps.ts",
+    "kind": "classes",
+    "name": "Chrono ShadowSlayer DPS",
+    "desc": "FMJ Rounds three times, Reload at three rifts, six more FMJ Rounds into Silver Bullet \u2014 the nine-shot nuke; Fire! spam inside Gunslinger Stance.",
+    "autoload": "Chrono ShadowSlayer",
+    "sha256": "58ac40f99c285c32a7458bc2b71a3114b91c9a919c516a952c72814e3b484b5f"
+  },
+  {
+    "path": "classes/chrono-shadowslayer/evade.ts",
+    "kind": "classes",
+    "name": "Chrono ShadowSlayer Evade",
+    "desc": "Tracer Rounds and FMJ Rounds alternating, Reload at three rifts, six more shots into Silver Bullet \u2014 the nine-shot nuke with the dodge buff kept up.",
+    "autoload": null,
+    "sha256": "ba8fad6d54ad1e4494d9ea3d2dcebe18d1de01b95a4ae17f843a927e686fa4ab"
+  },
+  {
+    "path": "classes/dragon-of-time/dragon-of-time.ts",
+    "kind": "classes",
+    "name": "Dragon of Time",
+    "desc": "Solo runs the 4-3-2-3-5 Convergence lap; a lane drops the Convergence press and spends Rend and Burning Fates on Discordance instead.",
+    "autoload": "Dragon of Time",
+    "sha256": "f2dea3b26846718d20c34374ead5e70aef2592ff1cb3f84071b2cbc9ff9fd7aa"
+  },
+  {
+    "path": "classes/dragonslayer-general/solo.ts",
+    "kind": "classes",
+    "name": "Dragonslayer General solo",
+    "desc": "Inspired and Keen Eye standing, Dragon's Demise on its clock, then General's Dragonbane spent into whichever of Piercing Eye, Seared Scales and Instilled Fear is missing.",
+    "autoload": "Dragonslayer General",
+    "sha256": "b5e83eeec6b7acc37ead7859dbed68434b44d9e7579fc9a61d3e5b6ce73c63fc"
+  },
+  {
+    "path": "classes/dragonslayer/solo.ts",
+    "kind": "classes",
+    "name": "Dragonslayer solo",
+    "desc": "Dragon's Bane kept on the target and spent into whichever upgraded effect the fight is missing, Charred and the free presses on their clocks.",
+    "autoload": "Dragonslayer",
+    "sha256": "7a423cf1b5085535d5527e0ad26a8a9d4dbd2be50420c8ebf85e1848e38a4f62"
+  },
+  {
+    "path": "classes/elemental-warrior/solo.ts",
+    "kind": "classes",
+    "name": "Elemental Warrior solo",
+    "desc": "Elemental Axe under every window, Elemental Power kept up, Voltaic Overload on a high mana bar, and the Fire/Earth/Energy fusions spent on Molten Armor, Critical Mass and Incandescent.",
+    "autoload": "Mythic Elemental Warrior",
+    "sha256": "7a7a7dcc09ddb2501489366c55180f06e9871134f98e955b6f4ca107c31e4051"
+  },
+  {
+    "path": "classes/enforcer/farm.ts",
+    "kind": "classes",
+    "name": "Enforcer farm",
+    "desc": "Event Horizon kept up for the heal and the Supercharge, Arc Lightning spent on its four targets, Jackhammer as the steady two-target stomp, Plasma Bolt to cash the charge.",
+    "autoload": "Enforcer",
+    "sha256": "68ecffbb4e1cfbb27aa86d4450fced564a33d17c9a5758a733c80f46457011db"
+  },
+  {
+    "path": "classes/eternal-inversionist/solo.ts",
+    "kind": "classes",
+    "name": "Eternal Inversionist solo",
+    "desc": "The 3-2-4-5 chain: Ancient Wrap, Twisted Viper, Stasis, then Caricature whenever its 16s cooldown allows.",
+    "autoload": "Eternal Inversionist",
+    "sha256": "f4885d5baa301e0a3197364286dc66117890c3b53e4337a559e3af693120a1fd"
+  },
+  {
+    "path": "classes/evolved-shaman/farm.ts",
+    "kind": "classes",
+    "name": "Evolved Shaman farm",
+    "desc": "Elemental Grasp kept standing for the stacking window, Furious Gale refreshed for Tailwing, Freezing Flame filling every gap, Refreshing Rain when hurt.",
+    "autoload": "Evolved Shaman",
+    "sha256": "48bfd2aecaf8cdeac1c3cdce995e8e48d0e6225e8a5f455f43a77770d49ea0f5"
+  },
+  {
+    "path": "classes/frost-spiritreaver/solo.ts",
+    "kind": "classes",
+    "name": "Frost SpiritReaver solo",
+    "desc": "Synchronize, gather Frozen Essence with the cheap hits, then cash the stacks in \u2014 Spirit Synchronization at both ends of the 5-2-1-3-4-5 cycle.",
+    "autoload": "Frost SpiritReaver",
+    "sha256": "00360ef89b440c81c589a8b46bf6675b92c7cdd62baf9f36f25c98acb5b9a2c1"
+  },
+  {
+    "path": "classes/frostval-barbarian/farm.ts",
+    "kind": "classes",
+    "name": "Frostval Barbarian farm",
+    "desc": "Silver Thaw/Maw/Jaw for the free mana and crit stacks, Enrage to turn the kit into damage, Winter's Depress on the targets, Frostval Gifts when hurt.",
+    "autoload": "Frostval Barbarian",
+    "sha256": "a2b95736bb1994ea5dfb0a4e3df42363f2dd4658502e16f1c844f2fb6f6c5431"
+  },
+  {
+    "path": "classes/glacial-berserker/glacial-berserker.ts",
+    "kind": "classes",
+    "name": "Glacial Berserker combo",
+    "desc": "Ancestral Rage stacks, Fists of Frost to chill, then Shout, Calm Before the Storm and Glacial Storm down the Ancestral chain.",
+    "autoload": "Glacial Berserker",
+    "sha256": "1bec385b174697ea689cb550bf0eb6f9b9cb0995936a80717c90a6f18d634c3a"
+  },
+  {
+    "path": "classes/healer/healer.ts",
+    "kind": "classes",
+    "name": "Healer starter",
+    "desc": "Solo rotation: heal under pressure, Energy Flow upkeep for mana and the damage cut, Holy nuke, Heartbeat filler.",
+    "autoload": "Healer",
+    "sha256": "687fcc0fcd0ec56b9d1c3a1d5b3d0a7fe1e7840733ffd7c9d45419b60467e1bf"
+  },
+  {
+    "path": "classes/horc-evader/dodge-dps.ts",
+    "kind": "classes",
+    "name": "Horc Evader dodge DPS",
+    "desc": "Dodge-wall upkeep, Blood Trail stacked to 4, Hunter's Call nuke on full stacks or Weak Spot, Whistle rage on a held wall.",
+    "autoload": "Horc Evader",
+    "sha256": "bd9abbe682d510841efeb86bc4f7a10f63941316ff129362c418a8ec3ba96799"
+  },
+  {
+    "path": "classes/imperial-chunin/imperial-chunin.ts",
+    "kind": "classes",
+    "name": "Imperial Chunin farm",
+    "desc": "Chi Blast nuke on cooldown, Spinning Dragon shield, Wind blind, Tsunami slow, Chi Strike filler.",
+    "autoload": "Imperial Chunin",
+    "sha256": "b6572fd8263ed28abef2a2c712cc55c046744a2d71ac02f11d6d23da67f90ff6"
+  },
+  {
+    "path": "classes/infinite-legion-dark-caster/infinite-legion-dark-caster.ts",
+    "kind": "classes",
+    "name": "Infinite Legion Dark Caster farm",
+    "desc": "Pact cash-in on cooldown, Scourge guaranteed-crit nuke, Combustion shred, Overshadowed debuff, Pulse filler.",
+    "autoload": "Infinite Legion Dark Caster",
+    "sha256": "7aec30857f2ea21d5c7eb11159f9954cdcefa9901827b77d1fd4a92a0c199bf4"
+  },
+  {
+    "path": "classes/kathool-adept/farm.ts",
+    "kind": "classes",
+    "name": "Kathool Adept farm",
+    "desc": "Madness by the auto, Feeding to five before each Frenzied Feast, Tidal on cooldown, and Call of Kathool whenever the pool can pay for it.",
+    "autoload": "Kathool Adept",
+    "sha256": "d92cc0de5add372289b9c98c7d6041e8cffcc04449d0b1e176d7971a1cbfec97"
+  },
+  {
+    "path": "classes/kings-echo/damage.ts",
+    "kind": "classes",
+    "name": "King's Echo damage",
+    "desc": "Full-damage loop: Censure upkeep, Bolt to 8 Residual stacks, CORVAK on a full battery, repeat.",
+    "autoload": "King's Echo",
+    "sha256": "bf5dc5d6d4fc67544e2151af8abc648e817f0f437677c91429b64455f87a39ea"
+  },
+  {
+    "path": "classes/kings-echo/defense.ts",
+    "kind": "classes",
+    "name": "King's Echo defense",
+    "desc": "Defensive loop: shield when exposed, Censure and Overthrown upkeep, Bolt to 8 stacks, CORVAK to reset the shield.",
+    "autoload": null,
+    "sha256": "a11912062ea862296387f7399da65be06a674c06f00e62626e19862a7b0b6e6e"
+  },
+  {
+    "path": "classes/legion-revenant/legion-revenant.ts",
+    "kind": "classes",
+    "name": "Legion Revenant DPS",
+    "desc": "Single-target rotation (4,3,2,5,3,2): Anathema nuke, Empowerment upkeep, Purgatory debuff, Malevolent Burst battery.",
+    "autoload": "Legion Revenant",
+    "sha256": "d07aa06ea6ef4f60d1127f39a9c59ac54767db3293418b405f769280680a2cf7"
+  },
+  {
+    "path": "classes/lightcaster/lightcaster.ts",
+    "kind": "classes",
+    "name": "LightCaster solo",
+    "desc": "Spotlight stack upkeep with guaranteed-hit shred, Illuminate buff upkeep and heals, Burned by Light nuke.",
+    "autoload": "LightCaster",
+    "sha256": "81908808505adb31bd496231f4e6e9ac4db63309b0f1ea02490543395da74576"
+  },
+  {
+    "path": "classes/lord-of-order/support.ts",
+    "kind": "classes",
+    "name": "Lord of Order support",
+    "desc": "The three buffs kept standing in their own order \u2014 Resurgence, Empowerment, Clarity \u2014 then Order stacked on the target while Strike of Order fills.",
+    "autoload": "Lord of Order",
+    "sha256": "5934ff1cdf3ff03e470550cfe1ba31dca62583eb2a7c1bd07569e18d64b8d19b"
+  },
+  {
+    "path": "classes/lycan/solo.ts",
+    "kind": "classes",
+    "name": "Lycan solo",
+    "desc": "The Howl \u2192 Pounce \u2192 Thrill \u2192 Savagery chain: Howl's Keystone Predator and stun into Pouncing Strike, then the free Thrill, then Savagery on repeat.",
+    "autoload": "Lycan",
+    "sha256": "1404b613c5b45ca6e83379d2c299a65463db30674e6e63ae3a3e7daf245ae0de"
+  },
+  {
+    "path": "classes/mage/mage.ts",
+    "kind": "classes",
+    "name": "Mage starter",
+    "desc": "Elemental combo rotation: Ice Shard sets Frozen Blood, Fireball spends it doubled, Explosion detonates Scorched, shield when hurt.",
+    "autoload": "Mage",
+    "sha256": "832ed0931beb1971ef9a0dccabfe29af579557ccb8f25da5121161d72dd4e12b"
+  },
+  {
+    "path": "classes/master-ranger/farm.ts",
+    "kind": "classes",
+    "name": "Master Ranger farm",
+    "desc": "Build Mark to six, spend it on Explosive Bolt, and keep the burn and the HoT on the two targets in front of you.",
+    "autoload": "Master Ranger",
+    "sha256": "79aff2323f20137711eef2d73987a4e16d48ffe0366ae40394d17eccb0f487d7"
+  },
+  {
+    "path": "classes/necrotic-chronomancer/farm.ts",
+    "kind": "classes",
+    "name": "Necrotic Chronomancer farm",
+    "desc": "Fixed 2-3-5-4 rotation: Bleeding Time, Temporal Reanimation, ShadowScythe's Future, ShadowScythe's Past, on repeat.",
+    "autoload": "Necrotic Chronomancer",
+    "sha256": "35bebd8ef11b6feddcfa5cb06334aed49b2cfd9eb1cdd18304f52849a11a5c3f"
+  },
+  {
+    "path": "classes/ninja/ninja.ts",
+    "kind": "classes",
+    "name": "Ninja survival",
+    "desc": "Vanish upkeep for +100% dodge, Smoke Bomb hit-down on target, Sharpened Edge for crit mana economy, Shuriken filler.",
+    "autoload": "Ninja",
+    "sha256": "e73c8624efe29f4a50317c6216bcbe54d4ee361e7a2566251753f7e0223dad28"
+  },
+  {
+    "path": "classes/northlands-monk/farm.ts",
+    "kind": "classes",
+    "name": "Northlands Monk farm",
+    "desc": "Winter Wind's damage-taken debuff first, Northland Lights for the Frostval Spirit stack, the Spirit Bomb on that stack, Present on cooldown.",
+    "autoload": "Northlands Monk",
+    "sha256": "c181f69e53abcb42542ab20173f501b3b9b5f9e71ef1515ecbcbfceb35f829f0"
+  },
+  {
+    "path": "classes/oracle/farm.ts",
+    "kind": "classes",
+    "name": "Oracle farm",
+    "desc": "Foresight's crit window and Foretell's Shared Link kept up, Edited Timeline on cooldown, and Group Divination only when the bar is low \u2014 its random judgment can be a debuff.",
+    "autoload": "Oracle",
+    "sha256": "07e09e462a310d885b836b88e663f48995bdf4d575c4342a74a76df6de0155fa"
+  },
+  {
+    "path": "classes/pyromancer/pyromancer.ts",
+    "kind": "classes",
+    "name": "Pyromancer farm",
+    "desc": "Scorch on a 6s clock, spent for double damage and an Incinerate stack by Flame Orb and Withering Blast, Burning Ward when hurt.",
+    "autoload": "Pyromancer",
+    "sha256": "5b7fd73760000942d0a919bda542ae80cf19ca8c72564f3ed0314107686b95e2"
+  },
+  {
+    "path": "classes/rogue/rogue.ts",
+    "kind": "classes",
+    "name": "Rogue starter",
+    "desc": "Poison rotation: execute as Viper's Kiss runs out, poison upkeep, Footwork while down, Stiletto for the execute buff.",
+    "autoload": "Rogue",
+    "sha256": "c165f9dc195f86b417eb99cb19588065616c0aa63ada1f23109762c3a8745085"
+  },
+  {
+    "path": "classes/royal-battlemage/royal-battlemage.ts",
+    "kind": "classes",
+    "name": "Royal BattleMage",
+    "desc": "Enchanted Blade into Arcane Devastation and Arcane Fire, Explosive Shield when hurt.",
+    "autoload": "Royal BattleMage",
+    "sha256": "de8ae11eb010c8b86d62cb66db2ecc0c4a885f1a636c84d3964c3f6c37bdbb5c"
+  },
+  {
+    "path": "classes/scarlet-sorceress/farm.ts",
+    "kind": "classes",
+    "name": "Scarlet Sorceress farm",
+    "desc": "Crimson Ritual stacked to five, Malevolence and Sanguine Pulse paid out of a pool with room in it, Mirroring Arcane on its clock, Blood Lust as the auto that pays it back.",
+    "autoload": "Scarlet Sorceress",
+    "sha256": "019d3267f1def1e6c56069a52d04d902f2c94afd2a183902eaaca3008e5b09f5"
+  },
+  {
+    "path": "classes/shadow-dragon-shinobi/dodge-dps.ts",
+    "kind": "classes",
+    "name": "Shadow Dragon Shinobi dodge DPS",
+    "desc": "Flaming Dragon upkeep, Shadow Kunai stacked to 10, foresight autos, Chi Heal on a hurt bar, Shadow Soul as the emergency.",
+    "autoload": "Shadow Dragon Shinobi",
+    "sha256": "75e662c0e9b414d3be3044ff0e2ce531f1a93a02f34d656b19548c6096eb4bc1"
+  },
+  {
+    "path": "classes/shadowscythe-general/shadowscythe-general.ts",
+    "kind": "classes",
+    "name": "ShadowScythe General farm",
+    "desc": "Blast and Picker stack Consuming Shadows across the pack, Void detonates at four plus, Rebirth heals, Slam fills.",
+    "autoload": "ShadowScythe General",
+    "sha256": "c755a8c370bd0c376a24e7603cb0c240f9bfb1953d65ad15d1dde6325ff7f05a"
+  },
+  {
+    "path": "classes/shaman/farm.ts",
+    "kind": "classes",
+    "name": "Shaman farm",
+    "desc": "Elemental Embrace kept standing on the target, Ancestor's Flame and Hydrophobia run as a doubled pair, Dry Lightning spent the moment it is up.",
+    "autoload": "Shaman",
+    "sha256": "6c98db45d077c390641620b093f3a5e00c5f065d733a4c216331b6ef666ba6b9"
+  },
+  {
+    "path": "classes/stonecrusher/stonecrusher.ts",
+    "kind": "classes",
+    "name": "StoneCrusher support DPS",
+    "desc": "Earth support rotation: shield when exposed, nukes inside Magnitude windows, Stalagmite upkeep, Echoing Earth on cooldown.",
+    "autoload": "StoneCrusher",
+    "sha256": "3ed053d139884205d6c805e4efe9906db4858f4e2624a5e3c3f162cbd1fd3965"
+  },
+  {
+    "path": "classes/swordmaster/swordmaster.ts",
+    "kind": "classes",
+    "name": "SwordMaster dodge DPS",
+    "desc": "Dodge melee rotation: Evasion wall upkeep, Nukiuchi nuke, Sever cripple, Bladefury crit buff.",
+    "autoload": "SwordMaster",
+    "sha256": "792d170269463fe8655b5a02c7d52cea4b1bbc1c8121475bc2665d64e2202e6a"
+  },
+  {
+    "path": "classes/vampire-lord/farming.ts",
+    "kind": "classes",
+    "name": "Vampire Lord farming",
+    "desc": "AoE farming rotation: Deafened uptime, Gouge/Devour on cooldown, Bat burst window.",
+    "autoload": null,
+    "sha256": "41a3de54740d94005a661c06889ea50f0228fdb37e3988d1023404fdf1c70f83"
+  },
+  {
+    "path": "classes/verus-doomknight/solo.ts",
+    "kind": "classes",
+    "name": "Verus DoomKnight solo",
+    "desc": "Keep Fractured Soul and Spiked standing, bank Doom to ten, then open Unleashed Doom and spend the gathered Darkness on Demise.",
+    "autoload": "Verus DoomKnight",
+    "sha256": "7493cb55eb7a4d3fa7e852eeccc1ec3afef8e5ff2759f6c632ebebb7fe10e772"
+  },
+  {
+    "path": "classes/void-highlord/burst.ts",
+    "kind": "classes",
+    "name": "Void Highlord burst",
+    "desc": "The guide's 435-432-432 loop: Unshackle, Gaze, then Armageddon when it is up and Shackle for the gap.",
+    "autoload": "Void HighLord",
+    "sha256": "4ec3a7abde182697adccfd5d117cf6ac83d13e86916d4d959d384762e2e8e77b"
+  },
+  {
+    "path": "classes/warrior/warrior.ts",
+    "kind": "classes",
+    "name": "Warrior starter",
+    "desc": "Single-target rotation: stun nuke on cooldown, Armor Shred upkeep, Prepared crits under guard, guard when hurt.",
+    "autoload": "Warrior",
+    "sha256": "1b8aeba38189c8a4aa664971eb9c319aca7dd8b03ba089142f49f37d0a71058b"
+  },
+  {
+    "path": "classes/yami-no-ronin/dodge-dps.ts",
+    "kind": "classes",
+    "name": "Yami no Ronin dodge DPS",
+    "desc": "Guide DPS rotation: Tachi/Kettou spam, Maku upkeep for Spinning Dragon, Jigen on the fading Yami. The nuke consumes Flash/Revealed \u2014 the dodge reset.",
+    "autoload": "Yami no Ronin",
+    "sha256": "2ed5dec6de73eb2306da0fe3393e713e6589a6030709c97a4ed7c53d8a88612e"
+  },
+  {
+    "path": "lib/bot.ts",
+    "kind": "lib",
+    "name": null,
+    "desc": null,
+    "autoload": null,
+    "sha256": "5c3dba309965e07ce5a9d00c8cfa1ecb2c96485971abfbaf936cb5e39fd37ddb"
+  },
+  {
+    "path": "lib/brawl.ts",
+    "kind": "lib",
+    "name": null,
+    "desc": null,
+    "autoload": null,
+    "sha256": "31a4b1d390404d7011298d22e07e0ff6890d5d44a4920f893927ce6983bb4c6a"
+  },
+  {
+    "path": "lib/gates.ts",
+    "kind": "lib",
+    "name": null,
+    "desc": null,
+    "autoload": null,
+    "sha256": "42e9c13ac8a38f86cb8e3f7c6cc042b666eedbeec4905ab0ab4b76b0f86885fd"
+  },
+  {
+    "path": "lib/gbot.ts",
+    "kind": "lib",
+    "name": null,
+    "desc": null,
+    "autoload": null,
+    "sha256": "7ecbbb182e4e7d5069f964cad48a7d8e502fac21c3ce2e71b3c11b113670807e"
+  },
+  {
+    "path": "lib/merges.ts",
+    "kind": "lib",
+    "name": null,
+    "desc": null,
+    "autoload": null,
+    "sha256": "0efd290beff53fb3823262b6057fbc2d260d18e91809ea0052f556cb7c227913"
+  },
+  {
+    "path": "lib/monsters.ts",
+    "kind": "lib",
+    "name": null,
+    "desc": null,
+    "autoload": null,
+    "sha256": "f8ef991d6d4105971456c4d05a49a47eeff555596218ea86b47f2fff9f8cb98e"
+  },
+  {
+    "path": "lib/nation.ts",
+    "kind": "lib",
+    "name": null,
+    "desc": null,
+    "autoload": null,
+    "sha256": "df9aed46fd371444d6a14034e57133ca5b6ee57205c205190e2e369134dd6143"
+  }
+]
