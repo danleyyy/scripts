@@ -7,11 +7,11 @@
 // target), Mirroring Arcane (25 mana, 8s), Malevolence (35 mana, 15s, heals you
 // first), Crimson Ritual (0 mana, 10% max hp, stacks pacts, 18s).
 
-const EMERGENCY_HP = 55; // below this: heal first, pay no blood
-const RITUAL_MIN_HP = 70; // Crimson Ritual needs at least this much hp
+const EMERGENCY_HP = 40; // below this: heal first, pay no blood
+const RITUAL_MIN_HP = 60; // Crimson Ritual needs at least this much hp
 const MAX_STACKS = 3; // pact stacks to keep up
-const PULSE_SPARE_HP = 40; // hp that must remain after Sanguine Pulse's cost
-const MALEVOLENCE_MIN_HP = 60; // Malevolence as a plain damage burst
+const PULSE_SPARE_HP = 25; // hp that must remain after Sanguine Pulse's cost
+const MALEVOLENCE_MIN_HP = 45; // Malevolence as a plain damage burst
 const SKIP_TICKS = 6; // ticks to leave a refused skill alone
 
 // Match a skill by name, falling back to its bar slot. Returns the usable name.
@@ -45,8 +45,9 @@ function decide(s, blocked) {
   if (crowd < 1) crowd = 1;
   const pulseFloor = crowd * 10 + PULSE_SPARE_HP;
 
+  // Mirroring Arcane costs no hp, so it stays allowed here.
   if (hp < EMERGENCY_HP) {
-    return pick(s, blocked, "Malevolence", "a3") || auto;
+    return pick(s, blocked, "Malevolence", "a3") || pick(s, blocked, "Mirroring Arcane", "a2") || auto;
   }
 
   if (pactDue && hp >= RITUAL_MIN_HP) {
