@@ -3142,21 +3142,5 @@
     "desc": null,
     "autoload": null,
     "sha256": "df9aed46fd371444d6a14034e57133ca5b6ee57205c205190e2e369134dd6143"
-  },
-  {
-    "path": "lib/resilient.ts",
-    "kind": "lib",
-    "name": null,
-    "desc": null,
-    "autoload": null,
-    "sha256": "d2493ed6b912d499b966a0dc3e7d7369d712fdcbf83504a474cb367abe36d361"
-  },
-  {
-    "path": "lib/zz-autoattack.ts",
-    "kind": "lib",
-    "name": null,
-    "desc": null,
-    "autoload": null,
-    "sha256": "6f823299344e35a633f87e9561a2892742e1ab92c4bbeea0e0fa9ce652c5cb76"
   }
 ]
